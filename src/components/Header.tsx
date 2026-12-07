@@ -28,16 +28,16 @@ export default function Header() {
         backdropFilter: scrolled ? 'blur(12px)' : 'none',
       }}
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 min-h-16 flex flex-wrap items-center justify-between">
         <a href={homeHref} className="font-display text-lg font-semibold tracking-tight" style={{ color: scrolled ? 'var(--text-primary)' : '#fff' }}>
           Sarzhyn Yar
         </a>
 
-        <nav className="hidden md:flex items-center gap-6">
-          {(['gallery', 'reviews', 'map'] as const).map((section) => (
+        <nav className="order-last flex w-full items-center justify-center gap-3 pb-2 text-center sm:gap-6 md:order-none md:w-auto md:pb-0">
+          {(['gallery', 'reviews', 'map', 'nearby'] as const).map((section) => (
             <a
               key={section}
-              href={`/${locale}/#${section}`}
+              href={section === 'nearby' ? `/${locale}/parks/` : `/${locale}/#${section}`}
               className="text-sm font-medium transition-colors"
               style={{ color: scrolled ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
             >
@@ -46,7 +46,7 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex h-16 items-center gap-2">
           <ThemeToggle />
           <LanguageToggle />
         </div>
