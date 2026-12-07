@@ -23,11 +23,13 @@ import MapEmbed from '@/components/MapEmbed';
 import FaqSection from '@/components/FaqSection';
 import SourcesSection from '@/components/SourcesSection';
 import Footer from '@/components/Footer';
+import NearbySection from '@/components/NearbySection';
+import type { Locale } from '@/i18n/routing';
 
 export default async function HomePage({
   params,
 }: {
-  params: Promise<{ locale: string }>;
+  params: Promise<{ locale: Locale }>;
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -58,6 +60,7 @@ export default async function HomePage({
         <Reviews />
         <ResponsibilitySection />
         <MapEmbed />
+        <NearbySection locale={locale} />
         <FaqSection />
         <SourcesSection />
       </main>

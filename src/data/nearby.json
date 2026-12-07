@@ -8,20 +8,37 @@
     "copy": {
       "uk": {
         "name": "Держпром",
-        "description": "Сполучені переходами корпуси формують силует конструктивістського ансамблю 1920-х років."
+        "description": "Сполучені переходами корпуси формують силует конструктивістського ансамблю 1920-х років.",
+        "history": "Комплекс звели у 1920-х як осередок державної промисловості.",
+        "look": "На майдані Свободи станьте навпроти групи корпусів і простежте, як переходи перетинають проміжки між ними."
       },
       "en": {
         "name": "Derzhprom",
-        "description": "Elevated bridges connect the wings of this 1920s Constructivist complex."
+        "description": "Elevated bridges connect the wings of this 1920s Constructivist complex.",
+        "history": "The complex was built in the 1920s to house state industry offices.",
+        "look": "From Freedom Square, line up several wings in one frame and follow the bridges across the gaps."
       },
       "zh": {
         "name": "国家工业大楼",
-        "description": "高架连廊连接各座楼翼，勾勒出这组 20 世纪 20 年代构成主义建筑的轮廓。"
+        "description": "高架连廊连接各座楼翼，勾勒出这组 20 世纪 20 年代构成主义建筑的轮廓。",
+        "history": "这组建筑建于20世纪20年代，原为国营工业机构办公场所。",
+        "look": "从自由广场对面把几座楼翼纳入同一画面，观察空中连廊怎样跨过楼间空隙。"
       },
       "ru": {
         "name": "Госпром",
-        "description": "Поднятые над улицей переходы соединяют корпуса конструктивистского ансамбля 1920-х годов."
+        "description": "Поднятые над улицей переходы соединяют корпуса конструктивистского ансамбля 1920-х годов.",
+        "history": "Комплекс построили в 1920-х для учреждений государственной промышленности.",
+        "look": "С площади Свободы включите в кадр несколько корпусов и проследите, как переходы пересекают промежутки."
       }
+    },
+    "geo": {
+      "latitude": 50.00639,
+      "longitude": 36.22722
+    },
+    "official": "https://www.derzhprom.kh.ua/",
+    "additionalPhoto": {
+      "path": "/images/nearby/derzhprom-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B4%D0%B5%D1%80%D0%B6%D0%BF%D1%80%D0%BE%D0%BC%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D1%96%2C_%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2_DJI_0057.jpg"
     }
   },
   {
@@ -33,20 +50,32 @@
     "copy": {
       "uk": {
         "name": "Майдан Свободи",
-        "description": "Кругла й прямокутна частини площі утворюють дві різні перспективи міського центру."
+        "description": "Кругла й прямокутна частини площі утворюють дві різні перспективи міського центру.",
+        "history": "Площа сформувалася як центр нового адміністративного району довкола Держпрому.",
+        "look": "З боку університету порівняйте пряму вісь площі з вигином забудови перед Держпромом."
       },
       "en": {
         "name": "Freedom Square",
-        "description": "The round and rectangular halves give the square two distinct views of the city centre."
+        "description": "The round and rectangular halves give the square two distinct views of the city centre.",
+        "history": "The square developed around Derzhprom as the centre of a new administrative district.",
+        "look": "From the university side, compare the straight axis of the square with the arc of buildings around Derzhprom."
       },
       "zh": {
         "name": "自由广场",
-        "description": "圆形和矩形两部分让广场呈现两种截然不同的市中心视角。"
+        "description": "圆形和矩形两部分让广场呈现两种截然不同的市中心视角。",
+        "history": "广场围绕国家工业大楼逐渐形成，是近代行政区的中心。",
+        "look": "从大学一侧望过去，对比广场的直线轴线和国家工业大楼前围合的弧线。"
       },
       "ru": {
         "name": "Площадь Свободы",
-        "description": "Круглая и прямоугольная части площади открывают два разных вида на центр города."
+        "description": "Круглая и прямоугольная части площади открывают два разных вида на центр города.",
+        "history": "Площадь сформировалась вокруг Госпрома как центр нового административного района.",
+        "look": "Со стороны университета сравните прямую ось площади с изгибом застройки перед Госпромом."
       }
+    },
+    "geo": {
+      "latitude": 50.00444,
+      "longitude": 36.23333
     }
   },
   {
@@ -58,20 +87,36 @@
     "copy": {
       "uk": {
         "name": "Дзеркальний струмінь",
-        "description": "Білу альтанку над фонтаном видно з Сумської, навпроти оперного театру."
+        "description": "Білу альтанку над фонтаном видно з Сумської, навпроти оперного театру.",
+        "history": "Повоєнний фонтан став одним із символів Харкова.",
+        "look": "З тротуару Сумської зніміть альтанку анфас, а збоку порівняйте її легкий силует із масивним об’ємом опери навпроти."
       },
       "en": {
         "name": "Mirror Stream",
-        "description": "The white pavilion above the fountain faces the opera house across Sumska Street."
+        "description": "The white pavilion above the fountain faces the opera house across Sumska Street.",
+        "history": "The fountain was built after the Second World War and became a city emblem.",
+        "look": "Frame the pavilion straight on from the Sumska footpath, then compare its light silhouette with the opera house across the street."
       },
       "zh": {
         "name": "镜面溪流喷泉",
-        "description": "白色亭子位于喷泉上方，隔苏姆斯卡街与歌剧院相望。"
+        "description": "白色亭子位于喷泉上方，隔苏姆斯卡街与歌剧院相望。",
+        "history": "喷泉建于二战后，后来成为哈尔科夫的城市象征之一。",
+        "look": "从苏姆斯卡街人行道正面拍亭子，再从侧面比较轻巧亭顶与对面歌剧院的厚重体量。"
       },
       "ru": {
         "name": "Зеркальная струя",
-        "description": "Белая беседка над фонтаном стоит на Сумской улице напротив оперного театра."
+        "description": "Белая беседка над фонтаном стоит на Сумской улице напротив оперного театра.",
+        "history": "Послевоенный фонтан стал одним из символов Харькова.",
+        "look": "С тротуара Сумской снимите беседку прямо, а сбоку сравните её лёгкий силуэт с массивом оперы напротив."
       }
+    },
+    "geo": {
+      "latitude": 49.99861,
+      "longitude": 36.23472
+    },
+    "additionalPhoto": {
+      "path": "/images/nearby/mirror-stream-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%96%D0%BF%D0%BD%D0%B8%D0%BD%D0%B0_%D0%BD%D0%B0_%D0%B0%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%86%D1%96_%D0%94%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D1%81%D1%82%D1%80%D1%83%D0%BC%D1%96%D0%BD%D1%8C_%D1%83_%D0%A5%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D1%96.jpg"
     }
   },
   {
@@ -83,20 +128,32 @@
     "copy": {
       "uk": {
         "name": "Майдан Конституції",
-        "description": "Історичний музей і монумент Незалежності допомагають зорієнтуватися на площі в старому центрі."
+        "description": "Історичний музей і монумент Незалежності допомагають зорієнтуватися на площі в старому центрі.",
+        "history": "Площа виросла біля історичного міського ядра та змінювала назви й пам’ятники.",
+        "look": "Від виходу метро простежте лінію історичних фасадів до скляної прибудови музею."
       },
       "en": {
         "name": "Constitution Square",
-        "description": "The historical museum and Independence Monument anchor this square in the old centre."
+        "description": "The historical museum and Independence Monument anchor this square in the old centre.",
+        "history": "The square grew beside Kharkiv’s historic core and has changed names and monuments over time.",
+        "look": "From the metro exit, follow the line of older façades towards the museum’s glass addition."
       },
       "zh": {
         "name": "宪法广场",
-        "description": "历史博物馆和独立纪念碑是辨认老城这座广场的两个地标。"
+        "description": "历史博物馆和独立纪念碑是辨认老城这座广场的两个地标。",
+        "history": "广场在老城核心旁发展成形，名称和纪念碑都曾更替。",
+        "look": "从地铁出口沿老建筑立面望向历史博物馆的玻璃扩建部分，看同一广场里的新旧层次。"
       },
       "ru": {
         "name": "Площадь Конституции",
-        "description": "Исторический музей и монумент Независимости служат ориентирами на площади в старом центре."
+        "description": "Исторический музей и монумент Независимости служат ориентирами на площади в старом центре.",
+        "history": "Площадь сложилась у исторического ядра города и меняла названия и памятники.",
+        "look": "От выхода метро проследите линию старых фасадов до стеклянной пристройки музея."
       }
+    },
+    "geo": {
+      "latitude": 49.9923694,
+      "longitude": 36.2311139
     }
   },
   {
@@ -108,20 +165,32 @@
     "copy": {
       "uk": {
         "name": "Благовіщенський собор",
-        "description": "Смугасті фасади й висока дзвіниця вирізняють неовізантійський собор на західному березі Лопані."
+        "description": "Смугасті фасади й висока дзвіниця вирізняють неовізантійський собор на західному березі Лопані.",
+        "history": "Нинішній собор споруджували на межі XIX і XX століть.",
+        "look": "Відійдіть на пішохідний край Благовіщенського майдану, щоб разом побачити дзвіницю, куполи та смугасту кладку."
       },
       "en": {
         "name": "Annunciation Cathedral",
-        "description": "Striped masonry and a tall bell tower distinguish this Neo-Byzantine cathedral on the west bank of the Lopan."
+        "description": "Striped masonry and a tall bell tower distinguish this Neo-Byzantine cathedral on the west bank of the Lopan.",
+        "history": "Construction of the present cathedral spanned the turn of the twentieth century.",
+        "look": "From the pedestrian edge of Blahovishchenskyi Square, frame the bell tower, domes and striped masonry together."
       },
       "zh": {
         "name": "圣母领报主教座堂",
-        "description": "条纹砖石立面与高耸钟楼，让洛潘河西岸的这座新拜占庭式主教座堂格外醒目。"
+        "description": "条纹砖石立面与高耸钟楼，让洛潘河西岸的这座新拜占庭式主教座堂格外醒目。",
+        "history": "现存主教座堂建于19世纪末至20世纪初。",
+        "look": "从领报广场的人行区域退后几步，把钟楼、穹顶和条纹砌体拍进同一张照片。"
       },
       "ru": {
         "name": "Благовещенский собор",
-        "description": "Полосатая кладка и высокая колокольня выделяют неовизантийский собор на западном берегу Лопани."
+        "description": "Полосатая кладка и высокая колокольня выделяют неовизантийский собор на западном берегу Лопани.",
+        "history": "Нынешний собор строился на рубеже XIX и XX веков.",
+        "look": "С пешеходного края Благовещенской площади соберите в кадре колокольню, купола и полосатую кладку."
       }
+    },
+    "geo": {
+      "latitude": 49.99028,
+      "longitude": 36.22417
     }
   },
   {
@@ -133,20 +202,32 @@
     "copy": {
       "uk": {
         "name": "Успенський собор",
-        "description": "Олександрівська дзвіниця височіє над Університетською гіркою і добре читається з боку Лопані."
+        "description": "Олександрівська дзвіниця височіє над Університетською гіркою і добре читається з боку Лопані.",
+        "history": "Олександрівську дзвіницю додали до соборного ансамблю в XIX столітті.",
+        "look": "Спершу знайдіть вежу з боку Лопані, а на Університетській порівняйте її з нижчим об’ємом храму."
       },
       "en": {
         "name": "Dormition Cathedral",
-        "description": "The Alexander Bell Tower rises over University Hill and is easy to pick out from the Lopan riverfront."
+        "description": "The Alexander Bell Tower rises over University Hill and is easy to pick out from the Lopan riverfront.",
+        "history": "The Alexander Bell Tower was added to the cathedral ensemble in the nineteenth century.",
+        "look": "Pick out the tower from the Lopan side, then compare its height with the lower church on Universytetska Street."
       },
       "zh": {
         "name": "圣母安息主教座堂",
-        "description": "亚历山大钟楼矗立在大学山上，从洛潘河滨就能辨认出它。"
+        "description": "亚历山大钟楼矗立在大学山上，从洛潘河滨就能辨认出它。",
+        "history": "亚历山大钟楼于19世纪加入教堂建筑群。",
+        "look": "先从洛潘河一侧辨认钟楼，再到大学街比较钟楼与较低的教堂主体。"
       },
       "ru": {
         "name": "Успенский собор",
-        "description": "Александровская колокольня возвышается над Университетской горкой и хорошо видна со стороны Лопани."
+        "description": "Александровская колокольня возвышается над Университетской горкой и хорошо видна со стороны Лопани.",
+        "history": "Александровскую колокольню добавили к соборному ансамблю в XIX веке.",
+        "look": "Сначала найдите башню со стороны Лопани, затем сравните её с более низким храмом на Университетской."
       }
+    },
+    "additionalPhoto": {
+      "path": "/images/nearby/dormition-cathedral-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Uspensky_Cathedral03.jpg"
     }
   },
   {
@@ -158,21 +239,34 @@
     "copy": {
       "uk": {
         "name": "Покровський собор",
-        "description": "Вертикальні яруси собору 1689 року нагадують силует українських дерев’яних церков."
+        "description": "Вертикальні яруси собору 1689 року нагадують силует українських дерев’яних церков.",
+        "history": "Собор 1689 року належить до найдавніших збережених споруд Харкова.",
+        "look": "З боку Університетської огляньте вертикальні яруси і відрізніть компактний собор від сусідніх монастирських будівель."
       },
       "en": {
         "name": "Intercession Cathedral",
-        "description": "The rising tiers of the cathedral, completed in 1689, recall the silhouette of Ukrainian wooden churches."
+        "description": "The rising tiers of the cathedral, completed in 1689, recall the silhouette of Ukrainian wooden churches.",
+        "history": "The 1689 cathedral is among the oldest surviving buildings in Kharkiv.",
+        "look": "From Universytetska Street, follow the rising tiers and distinguish the compact cathedral from its monastery neighbours."
       },
       "zh": {
         "name": "圣母代祷主教座堂",
-        "description": "这座建成于 1689 年的教堂层层向上收束，轮廓让人想到乌克兰传统木教堂。"
+        "description": "这座建成于 1689 年的教堂层层向上收束，轮廓让人想到乌克兰传统木教堂。",
+        "history": "教堂建于1689年，是哈尔科夫现存最古老的一批建筑之一。",
+        "look": "从大学街观察逐层收束的体量，辨认小巧的主教堂与旁边的修道院建筑。"
       },
       "ru": {
         "name": "Покровский собор",
-        "description": "Ярусы собора 1689 года напоминают силуэт украинских деревянных церквей."
+        "description": "Ярусы собора 1689 года напоминают силуэт украинских деревянных церквей.",
+        "history": "Собор 1689 года относится к старейшим сохранившимся зданиям Харькова.",
+        "look": "С Университетской проследите ярусы и отличите компактный собор от соседних монастырских построек."
       }
-    }
+    },
+    "additionalPhoto": {
+      "path": "/images/nearby/intercession-cathedral-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pokrovsky_Monastery_in_Kharkiv_by_Lypko_S._9.jpg"
+    },
+    "official": "https://kharkov-mon.church.ua/"
   },
   {
     "slug": "choral-synagogue",
@@ -183,20 +277,32 @@
     "copy": {
       "uk": {
         "name": "Харківська хоральна синагога",
-        "description": "Велика центральна арка й купол вирізняють синагогу на вулиці Григорія Сковороди."
+        "description": "Велика центральна арка й купол вирізняють синагогу на вулиці Григорія Сковороди.",
+        "history": "Синагога постала на початку XX століття як великий молитовний простір місцевої єврейської громади.",
+        "look": "З громадського тротуару на вулиці Сковороди зіставте центральну арку з бічними об’ємами й куполом."
       },
       "en": {
         "name": "Kharkiv Choral Synagogue",
-        "description": "A broad central arch and a dome distinguish the synagogue on Hryhoriia Skovorody Street."
+        "description": "A broad central arch and a dome distinguish the synagogue on Hryhoriia Skovorody Street.",
+        "history": "The early twentieth-century synagogue served as a major place of worship for Kharkiv’s Jewish community.",
+        "look": "From the public footpath on Skovorody Street, compare the giant central arch with the side volumes and dome."
       },
       "zh": {
         "name": "哈尔科夫合唱犹太会堂",
-        "description": "斯科沃罗达街上的大拱门和穹顶，是这座犹太会堂最醒目的特征。"
+        "description": "斯科沃罗达街上的大拱门和穹顶，是这座犹太会堂最醒目的特征。",
+        "history": "这座犹太会堂建于20世纪初，是当时哈尔科夫犹太社群的重要礼拜场所。",
+        "look": "从斯科沃罗达街的公共人行道看中央大拱门，比较两侧建筑和上方穹顶的比例。"
       },
       "ru": {
         "name": "Харьковская хоральная синагога",
-        "description": "Большая центральная арка и купол выделяют синагогу на улице Григория Сковороды."
+        "description": "Большая центральная арка и купол выделяют синагогу на улице Григория Сковороды.",
+        "history": "Синагога возникла в начале XX века как крупный молитвенный зал еврейской общины Харькова.",
+        "look": "С общественного тротуара на улице Сковороды сопоставьте центральную арку с боковыми объёмами и куполом."
       }
+    },
+    "geo": {
+      "latitude": 49.9924389,
+      "longitude": 36.2348639
     }
   },
   {
@@ -208,21 +314,34 @@
     "copy": {
       "uk": {
         "name": "Собор Успіння Пресвятої Діви Марії",
-        "description": "Гострі арки й цегляна вежа позначають римо-католицький собор на вулиці Гоголя."
+        "description": "Гострі арки й цегляна вежа позначають римо-католицький собор на вулиці Гоголя.",
+        "history": "Цегляний костел кінця XIX століття належить до римо-католицької традиції міста.",
+        "look": "На вулиці Гоголя простежте вертикаль вежі й ритм стрілчастих прорізів на фасаді."
       },
       "en": {
         "name": "Catholic Cathedral of the Assumption",
-        "description": "Pointed arches and a brick tower mark the Roman Catholic cathedral on Hohol Street."
+        "description": "Pointed arches and a brick tower mark the Roman Catholic cathedral on Hohol Street.",
+        "history": "The late nineteenth-century brick church belongs to Kharkiv’s Roman Catholic heritage.",
+        "look": "On Hohol Street, look up the tower and trace the rhythm of pointed openings across the brick façade."
       },
       "zh": {
         "name": "圣母升天天主教主教座堂",
-        "description": "尖拱和砖塔标示出果戈理街上的这座罗马天主教主教座堂。"
+        "description": "尖拱和砖塔标示出果戈理街上的这座罗马天主教主教座堂。",
+        "history": "这座19世纪末的砖砌教堂是哈尔科夫罗马天主教传统的一部分。",
+        "look": "从果戈理街仰望塔楼，沿砖立面观察一组组尖拱门窗的节奏。"
       },
       "ru": {
         "name": "Католический собор Успения Девы Марии",
-        "description": "Стрельчатые арки и кирпичная башня выделяют римско-католический собор на улице Гоголя."
+        "description": "Стрельчатые арки и кирпичная башня выделяют римско-католический собор на улице Гоголя.",
+        "history": "Кирпичный костёл конца XIX века относится к римско-католическому наследию города.",
+        "look": "На улице Гоголя проследите вертикаль башни и ритм стрельчатых проёмов."
       }
-    }
+    },
+    "geo": {
+      "latitude": 49.9964,
+      "longitude": 36.235
+    },
+    "official": "https://gcatholic.org/churches/europe/3060"
   },
   {
     "slug": "sumtsov-historical-museum",
@@ -233,22 +352,34 @@
     "copy": {
       "uk": {
         "name": "Історичний музей імені М. Ф. Сумцова",
-        "description": "Музей зберігає матеріали про історію Слобожанщини. Скляна прибудова контрастує з історичним корпусом."
+        "description": "Музей зберігає матеріали про історію Слобожанщини. Скляна прибудова контрастує з історичним корпусом.",
+        "history": "Музей імені етнографа Миколи Сумцова збирає матеріали з історії краю.",
+        "look": "З майдану Конституції порівняйте стару кладку зі скляним входом, а всередині почніть із доступної виставки про Слобожанщину."
       },
       "en": {
         "name": "Sumtsov Historical Museum",
-        "description": "The collection traces Sloboda Ukraine’s history. A glass addition contrasts with the historic building."
+        "description": "The collection traces Sloboda Ukraine’s history. A glass addition contrasts with the historic building.",
+        "history": "Named for the ethnographer Mykola Sumtsov, the museum collects material on the region’s history.",
+        "look": "Compare the older masonry and glass entrance from Constitution Square, then start with a regional history exhibition if available."
       },
       "zh": {
         "name": "苏姆佐夫历史博物馆",
-        "description": "馆藏梳理斯洛博达乌克兰的历史，玻璃扩建部分与老馆形成鲜明对比。"
+        "description": "馆藏梳理斯洛博达乌克兰的历史，玻璃扩建部分与老馆形成鲜明对比。",
+        "history": "博物馆以民族志学者米科拉·苏姆佐夫命名，收藏与区域历史有关的资料。",
+        "look": "先在宪法广场比较老砖墙与玻璃入口，开放展览中可优先看斯洛博达地方史。"
       },
       "ru": {
         "name": "Исторический музей имени Н. Ф. Сумцова",
-        "description": "Коллекция рассказывает об истории Слобожанщины. Стеклянная пристройка контрастирует с историческим корпусом."
+        "description": "Коллекция рассказывает об истории Слобожанщины. Стеклянная пристройка контрастирует с историческим корпусом.",
+        "history": "Музей имени этнографа Николая Сумцова собирает материалы по истории края.",
+        "look": "С площади Конституции сравните старую кладку со стеклянным входом, а внутри начните с доступной выставки о Слобожанщине."
       }
     },
-    "official": "https://museum.kh.ua/en/visit/"
+    "official": "https://museum.kh.ua/en/visit/",
+    "geo": {
+      "latitude": 49.9925,
+      "longitude": 36.2305
+    }
   },
   {
     "slug": "art-museum",
@@ -259,19 +390,27 @@
     "copy": {
       "uk": {
         "name": "Харківський художній музей",
-        "description": "Колекція живопису й графіки розміщена в історичній будівлі на вулиці Жон Мироносиць."
+        "description": "Колекція живопису й графіки розміщена в історичній будівлі на вулиці Жон Мироносиць.",
+        "history": "Історичний особняк на вулиці Жон Мироносиць став домом для міської художньої колекції.",
+        "look": "Зупиніться навпроти входу, щоб роздивитися ритм вікон, потім оберіть доступну експозицію живопису або графіки."
       },
       "en": {
         "name": "Kharkiv Art Museum",
-        "description": "The collection of paintings and works on paper occupies a historic building on Zhon Myronosyts Street."
+        "description": "The collection of paintings and works on paper occupies a historic building on Zhon Myronosyts Street.",
+        "history": "A historic mansion on Zhon Myronosyts Street became home to the city’s art collection.",
+        "look": "Look at the window rhythm from opposite the entrance, then choose an available painting or works-on-paper exhibition."
       },
       "zh": {
         "name": "哈尔科夫美术馆",
-        "description": "馆内收藏绘画和纸本作品，馆舍是妇女持香街上的一座历史建筑。"
+        "description": "馆内收藏绘画和纸本作品，馆舍是妇女持香街上的一座历史建筑。",
+        "history": "妇女持香街上的历史宅邸后来成为城市艺术收藏的馆舍。",
+        "look": "先从入口对面看立面的窗列，再从当天开放的绘画或纸本作品展中选一场细看。"
       },
       "ru": {
         "name": "Харьковский художественный музей",
-        "description": "Живопись и графика размещены в историческом здании на улице Жен Мироносиц."
+        "description": "Живопись и графика размещены в историческом здании на улице Жен Мироносиц.",
+        "history": "Исторический особняк на улице Жен Мироносиц стал домом городской художественной коллекции.",
+        "look": "Рассмотрите ритм окон напротив входа, затем выберите доступную выставку живописи или графики."
       }
     },
     "official": "https://artmuseum.kh.ua/"
@@ -285,19 +424,27 @@
     "copy": {
       "uk": {
         "name": "Харківський літературний музей",
-        "description": "Літературні виставки пов’язують рукописи й видання з історією українського культурного життя Харкова."
+        "description": "Літературні виставки пов’язують рукописи й видання з історією українського культурного життя Харкова.",
+        "history": "Музей зберігає пам’ять про харківські літературні кола та українські видання XX століття.",
+        "look": "Знайдіть вхід на Багалія, 6, і в доступній експозиції зіставте рукопис, видання й історію автора."
       },
       "en": {
         "name": "Kharkiv Literary Museum",
-        "description": "Exhibitions connect manuscripts and editions to the history of Ukrainian cultural life in Kharkiv."
+        "description": "Exhibitions connect manuscripts and editions to the history of Ukrainian cultural life in Kharkiv.",
+        "history": "The museum preserves the story of Kharkiv’s literary circles and twentieth-century Ukrainian publishing.",
+        "look": "Find the entrance at Bahaliia 6 and, in an available exhibition, connect a manuscript and a printed edition to the author’s story."
       },
       "zh": {
         "name": "哈尔科夫文学博物馆",
-        "description": "展览通过手稿和出版物串联哈尔科夫的乌克兰文化生活史。"
+        "description": "展览通过手稿和出版物串联哈尔科夫的乌克兰文化生活史。",
+        "history": "馆藏记录哈尔科夫的文学团体与20世纪乌克兰出版史。",
+        "look": "认准巴哈利亚街6号，在开放展览里挑一位作家，把手稿、出版物和生平对照着看。"
       },
       "ru": {
         "name": "Харьковский литературный музей",
-        "description": "Выставки связывают рукописи и издания с историей украинской культурной жизни Харькова."
+        "description": "Выставки связывают рукописи и издания с историей украинской культурной жизни Харькова.",
+        "history": "Музей сохраняет память о литературных кругах Харькова и украинских изданиях XX века.",
+        "look": "Найдите вход на Багалия, 6, и в доступной экспозиции сопоставьте рукопись, издание и судьбу автора."
       }
     },
     "official": "https://litme.com.ua/"
@@ -311,22 +458,34 @@
     "copy": {
       "uk": {
         "name": "Харківський зоопарк",
-        "description": "Зоопарк має окремий вхід із боку саду Шевченка й власні правила відвідування."
+        "description": "Зоопарк має окремий вхід із боку саду Шевченка й власні правила відвідування.",
+        "history": "Зоопарк виріс із зоологічної виставки кінця XIX століття поблизу університетського саду.",
+        "look": "Біля входу зі сторони саду Шевченка звірте схему і виберіть одну ділянку, не намагаючись охопити всі вольєри."
       },
       "en": {
         "name": "Kharkiv Zoo",
-        "description": "The zoo has its own entrance from the Shevchenko Garden side and separate visitor rules."
+        "description": "The zoo has its own entrance from the Shevchenko Garden side and separate visitor rules.",
+        "history": "The zoo grew out of a late nineteenth-century zoological exhibition near the university garden.",
+        "look": "At the Shevchenko Garden-side entrance, consult the site map and choose one group of enclosures to explore first."
       },
       "zh": {
         "name": "哈尔科夫动物园",
-        "description": "动物园在舍甫琴科花园一侧设有独立入口，并有自己的入园规定。"
+        "description": "动物园在舍甫琴科花园一侧设有独立入口，并有自己的入园规定。",
+        "history": "动物园源于19世纪末大学花园附近举办的动物展览。",
+        "look": "从舍甫琴科花园一侧到入口后先看园区图，选一组相邻展区游览。"
       },
       "ru": {
         "name": "Харьковский зоопарк",
-        "description": "У зоопарка отдельный вход со стороны сада Шевченко и собственные правила посещения."
+        "description": "У зоопарка отдельный вход со стороны сада Шевченко и собственные правила посещения.",
+        "history": "Зоопарк вырос из зоологической выставки конца XIX века возле университетского сада.",
+        "look": "У входа со стороны сада Шевченко сверьте схему и сначала выберите одну группу вольеров."
       }
     },
-    "official": "https://zoo.kharkiv.ua/about-us-en"
+    "official": "https://zoo.kharkiv.ua/about-us-en",
+    "additionalPhoto": {
+      "path": "/images/nearby/kharkiv-zoo-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%82%D0%B0%D1%88%D0%BD%D0%B8%D0%BA_%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA%D1%83.jpg"
+    }
   },
   {
     "slug": "opera-house",
@@ -337,22 +496,34 @@
     "copy": {
       "uk": {
         "name": "Харківський театр опери та балету імені М. В. Лисенка",
-        "description": "Широкі сходи та масивні навісні об’єми модерністської будівлі звернені до Сумської."
+        "description": "Широкі сходи та масивні навісні об’єми модерністської будівлі звернені до Сумської.",
+        "history": "Модерністська будівля на Сумській стала новим домом оперної та балетної трупи наприкінці XX століття.",
+        "look": "З боку Дзеркального струменя видно, як широкі сходи підводять до навислих об’ємів театру."
       },
       "en": {
         "name": "Kharkiv Opera and Ballet Theatre",
-        "description": "Broad steps and projecting volumes face Sumska Street on the modernist opera house."
+        "description": "Broad steps and projecting volumes face Sumska Street on the modernist opera house.",
+        "history": "The modernist Sumska Street building became the opera and ballet company’s new home late in the twentieth century.",
+        "look": "From the Mirror Stream side, look across the street to see how the broad steps lead up to the projecting masses."
       },
       "zh": {
         "name": "哈尔科夫歌剧与芭蕾舞剧院",
-        "description": "面向苏姆斯卡街的宽台阶与大尺度悬挑体量，是这座现代主义歌剧院的主要特征。"
+        "description": "面向苏姆斯卡街的宽台阶与大尺度悬挑体量，是这座现代主义歌剧院的主要特征。",
+        "history": "这座现代主义建筑于20世纪后期成为歌剧与芭蕾舞团的新家。",
+        "look": "从镜面溪流喷泉一侧隔街看，宽台阶把视线引到上方悬挑的体量。"
       },
       "ru": {
         "name": "Харьковский театр оперы и балета имени Н. В. Лысенко",
-        "description": "Широкие ступени и выступающие объёмы модернистского театра обращены к Сумской улице."
+        "description": "Широкие ступени и выступающие объёмы модернистского театра обращены к Сумской улице.",
+        "history": "Модернистское здание на Сумской стало новым домом оперы и балета в конце XX века.",
+        "look": "Со стороны Зеркальной струи видно, как широкие ступени ведут к нависающим объёмам театра."
       }
     },
-    "official": "https://east-opera.com/"
+    "official": "https://east-opera.com/",
+    "geo": {
+      "latitude": 49.9991,
+      "longitude": 36.2323
+    }
   },
   {
     "slug": "philharmonic",
@@ -363,19 +534,27 @@
     "copy": {
       "uk": {
         "name": "Харківська обласна філармонія",
-        "description": "Концертний комплекс на Римарській об’єднує історичну залу та органну залу."
+        "description": "Концертний комплекс на Римарській об’єднує історичну залу та органну залу.",
+        "history": "Історична зала на Римарській пов’язана з ранньою історією місцевої опери й концертного життя.",
+        "look": "Зніміть фасад з Римарської, а на квитку звірте, чи подія відбувається в органній залі."
       },
       "en": {
         "name": "Kharkiv Philharmonic",
-        "description": "The Rymarska Street concert complex includes a historic hall and an organ hall."
+        "description": "The Rymarska Street concert complex includes a historic hall and an organ hall.",
+        "history": "The historic Rymarska hall is tied to the early history of local opera and concert life.",
+        "look": "Frame the façade from Rymarska Street, then check whether your ticket lists the organ hall."
       },
       "zh": {
         "name": "哈尔科夫爱乐音乐厅",
-        "description": "雷马尔斯卡街上的音乐厅建筑群内设历史演奏厅和管风琴厅。"
+        "description": "雷马尔斯卡街上的音乐厅建筑群内设历史演奏厅和管风琴厅。",
+        "history": "雷马尔斯卡街上的历史大厅与当地早期歌剧和音乐会活动有关。",
+        "look": "先从街面拍大厅外观，再核对票面写的是历史大厅还是管风琴厅。"
       },
       "ru": {
         "name": "Харьковская областная филармония",
-        "description": "Концертный комплекс на Рымарской объединяет исторический и органный залы."
+        "description": "Концертный комплекс на Рымарской объединяет исторический и органный залы.",
+        "history": "Исторический зал на Рымарской связан с ранней историей местной оперы и концертной жизни.",
+        "look": "Снимите фасад с Рымарской, а в билете проверьте, указан ли органный зал."
       }
     },
     "official": "https://www.filarmonia.kh.ua/"
@@ -389,20 +568,32 @@
     "copy": {
       "uk": {
         "name": "Театр імені Тараса Шевченка",
-        "description": "Історія українського драматичного театру на Сумській пов’язана з Лесем Курбасом і театром «Березіль»."
+        "description": "Історія українського драматичного театру на Сумській пов’язана з Лесем Курбасом і театром «Березіль».",
+        "history": "Історія театру пов’язана з «Березолем» Леся Курбаса, який працював у Харкові в міжвоєнний період.",
+        "look": "На Сумській порівняйте оздоблені верхні вікна і центральний вхід, звідки починається театральний маршрут."
       },
       "en": {
         "name": "Shevchenko Drama Theatre",
-        "description": "This Ukrainian drama theatre is associated with Les Kurbas and his Berezil theatre company."
+        "description": "This Ukrainian drama theatre is associated with Les Kurbas and his Berezil theatre company.",
+        "history": "The theatre’s history is linked to Les Kurbas’s Berezil company, which worked in interwar Kharkiv.",
+        "look": "On Sumska Street, compare the ornamented upper windows with the central entrance before checking the venue listing."
       },
       "zh": {
         "name": "舍甫琴科戏剧院",
-        "description": "这座乌克兰戏剧院与导演莱斯·库尔巴斯和他的贝列齐尔剧团渊源深厚。"
+        "description": "这座乌克兰戏剧院与导演莱斯·库尔巴斯和他的贝列齐尔剧团渊源深厚。",
+        "history": "剧院与两次世界大战之间曾在哈尔科夫演出的莱斯·库尔巴斯「贝列齐尔」剧团渊源深厚。",
+        "look": "在苏姆斯卡街先比较上层装饰窗和中央入口，再核对演出公告所列场地。"
       },
       "ru": {
         "name": "Театр имени Тараса Шевченко",
-        "description": "История украинского драматического театра на Сумской связана с Лесем Курбасом и театром «Березиль»."
+        "description": "История украинского драматического театра на Сумской связана с Лесем Курбасом и театром «Березиль».",
+        "history": "История театра связана с «Березилем» Леся Курбаса, работавшим в Харькове между войнами.",
+        "look": "На Сумской сравните украшенные окна верхнего этажа с центральным входом, прежде чем свериться с афишей."
       }
+    },
+    "geo": {
+      "latitude": 49.995,
+      "longitude": 36.2317
     }
   },
   {
@@ -414,22 +605,34 @@
     "copy": {
       "uk": {
         "name": "Вокзал Харків-Пасажирський",
-        "description": "Повоєнний вокзал вирізняють симетричний фасад і дві вежі над Привокзальним майданом."
+        "description": "Повоєнний вокзал вирізняють симетричний фасад і дві вежі над Привокзальним майданом.",
+        "history": "Нинішній вокзал звели після Другої світової війни на місці попереднього термінала.",
+        "look": "На Привокзальному майдані знайдіть центральну вісь двох веж, а для поїзда перевірте вказівники до своєї платформи."
       },
       "en": {
         "name": "Kharkiv Passenger Railway Station",
-        "description": "The post-war station has a symmetrical façade and twin towers facing Station Square."
+        "description": "The post-war station has a symmetrical façade and twin towers facing Station Square.",
+        "history": "The present station replaced an earlier terminal after the Second World War.",
+        "look": "Find the axis between the two towers from Station Square, then follow signs to your platform if taking a train."
       },
       "zh": {
         "name": "哈尔科夫客运火车站",
-        "description": "战后修建的车站以对称立面和面向站前广场的两座塔楼为特色。"
+        "description": "战后修建的车站以对称立面和面向站前广场的两座塔楼为特色。",
+        "history": "现存车站是在二战后重建的，取代了原有站房。",
+        "look": "在站前广场找双塔之间的中轴看建筑；乘车则按现场导向前往自己的站台。"
       },
       "ru": {
         "name": "Вокзал Харьков-Пассажирский",
-        "description": "Послевоенный вокзал выделяется симметричным фасадом и двумя башнями над Привокзальной площадью."
+        "description": "Послевоенный вокзал выделяется симметричным фасадом и двумя башнями над Привокзальной площадью.",
+        "history": "Нынешний вокзал заменил прежний терминал после Второй мировой войны.",
+        "look": "На Привокзальной площади найдите ось между двумя башнями, а перед поездкой сверяйтесь с указателями платформ."
       }
     },
-    "official": "https://www.uz.gov.ua/"
+    "official": "https://www.uz.gov.ua/",
+    "geo": {
+      "latitude": 49.98972,
+      "longitude": 36.20361
+    }
   },
   {
     "slug": "slovo-building",
@@ -440,20 +643,36 @@
     "copy": {
       "uk": {
         "name": "Будинок «Слово»",
-        "description": "Житловий будинок пов’язаний з українськими письменниками доби Розстріляного відродження."
+        "description": "Житловий будинок пов’язаний з українськими письменниками доби Розстріляного відродження.",
+        "history": "Письменницький кооператив звів будинок наприкінці 1920-х, а долі мешканців стали частиною історії репресій 1930-х.",
+        "look": "На вулиці Культури знайдіть меморіальну дошку й оглядайте житловий будинок з тротуару."
       },
       "en": {
         "name": "Slovo Building",
-        "description": "This residential building is linked to the Ukrainian writers of the Executed Renaissance."
+        "description": "This residential building is linked to the Ukrainian writers of the Executed Renaissance.",
+        "history": "A writers’ cooperative built the residence in the late 1920s. Its residents’ lives became part of the history of the 1930s repression.",
+        "look": "Find the memorial plaque on Kultury Street and view the residential building from the pavement."
       },
       "zh": {
         "name": "斯洛沃作家公寓",
-        "description": "这座住宅楼与乌克兰「被处决的文艺复兴」一代作家密切相关。"
+        "description": "这座住宅楼与乌克兰「被处决的文艺复兴」一代作家密切相关。",
+        "history": "作家合作社在20世纪20年代末建成这座公寓，许多住户的命运与30年代的政治迫害相连。",
+        "look": "在文化街找纪念牌，从人行道观察这栋仍用于居住的建筑。"
       },
       "ru": {
         "name": "Дом «Слово»",
-        "description": "Жилой дом связан с украинскими писателями эпохи Расстрелянного возрождения."
+        "description": "Жилой дом связан с украинскими писателями эпохи Расстрелянного возрождения.",
+        "history": "Писательский кооператив построил дом в конце 1920-х, а судьбы жильцов связаны с историей репрессий 1930-х.",
+        "look": "Найдите мемориальную доску на улице Культуры и осматривайте жилой дом с тротуара."
       }
+    },
+    "geo": {
+      "latitude": 50.01167,
+      "longitude": 36.23417
+    },
+    "additionalPhoto": {
+      "path": "/images/nearby/slovo-building-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kharkiv_Kulturi_9_SLOVO.jpg"
     }
   },
   {
@@ -465,22 +684,38 @@
     "copy": {
       "uk": {
         "name": "Будинок проєктів",
-        "description": "Колишній Будинок проєктів на площі Свободи нині є головним корпусом Каразінського університету."
+        "description": "Колишній Будинок проєктів на площі Свободи нині є головним корпусом Каразінського університету.",
+        "history": "Будинок проєктів належить до адміністративного ансамблю площі. Після війни його перебудували для університету.",
+        "look": "Порівняйте довгий фасад головного корпусу з окремими об’ємами сусіднього Держпрому."
       },
       "en": {
         "name": "House of Projects",
-        "description": "The former House of Projects on Freedom Square became the main building of Karazin University."
+        "description": "The former House of Projects on Freedom Square became the main building of Karazin University.",
+        "history": "The House of Projects was part of the square’s administrative ensemble and was rebuilt for the university after the war.",
+        "look": "Compare the long university frontage with Derzhprom’s separate wings across the ensemble."
       },
       "zh": {
         "name": "设计机构大楼",
-        "description": "自由广场上的原设计机构大楼后来成为卡拉津大学主楼。"
+        "description": "自由广场上的原设计机构大楼后来成为卡拉津大学主楼。",
+        "history": "设计机构大楼原属广场行政建筑群，战后改建为大学使用。",
+        "look": "比较大学主楼连成一体的长立面与国家工业大楼错落分开的楼翼。"
       },
       "ru": {
         "name": "Дом проектов",
-        "description": "Бывший Дом проектов на площади Свободы стал главным корпусом Каразинского университета."
+        "description": "Бывший Дом проектов на площади Свободы стал главным корпусом Каразинского университета.",
+        "history": "Дом проектов входил в административный ансамбль площади и после войны был перестроен для университета.",
+        "look": "Сравните длинный университетский фасад с отдельными объёмами соседнего Госпрома."
       }
     },
-    "official": "https://karazin.ua/"
+    "official": "https://karazin.ua/",
+    "geo": {
+      "latitude": 50.00417,
+      "longitude": 36.22778
+    },
+    "additionalPhoto": {
+      "path": "/images/nearby/house-of-projects-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kharkiv_Svobody_04_2021_-_01.jpg"
+    }
   },
   {
     "slug": "drobytsky-yar",
@@ -491,20 +726,32 @@
     "copy": {
       "uk": {
         "name": "Дробицький Яр",
-        "description": "Меморіал на східній околиці Харкова вшановує євреїв та інших людей, убитих під час нацистської окупації."
+        "description": "Меморіал на східній околиці Харкова вшановує євреїв та інших людей, убитих під час нацистської окупації.",
+        "history": "Меморіал вшановує людей, убитих під час нацистської окупації Харкова.",
+        "look": "На відкритій для відвідувачів ділянці почніть із меморіального знака й прочитайте написи, дотримуючись тиші."
       },
       "en": {
         "name": "Drobytsky Yar Holocaust Memorial",
-        "description": "The memorial on Kharkiv’s eastern edge commemorates Jews and other people murdered during the Nazi occupation."
+        "description": "The memorial on Kharkiv’s eastern edge commemorates Jews and other people murdered during the Nazi occupation.",
+        "history": "The memorial commemorates people murdered during the Nazi occupation of Kharkiv.",
+        "look": "In the area open to visitors, begin at the memorial sign and take time to read the inscriptions quietly."
       },
       "zh": {
         "name": "德罗比茨基亚尔大屠杀纪念地",
-        "description": "哈尔科夫东郊的这处纪念地悼念纳粹占领时期遇害的犹太人及其他受害者。"
+        "description": "哈尔科夫东郊的这处纪念地悼念纳粹占领时期遇害的犹太人及其他受害者。",
+        "history": "纪念地悼念纳粹占领哈尔科夫期间遭杀害的人。",
+        "look": "在开放范围内先看纪念标志，再安静阅读铭文，给悼念者留出空间。"
       },
       "ru": {
         "name": "Мемориал Дробицкий Яр",
-        "description": "Мемориал на восточной окраине Харькова посвящён евреям и другим людям, убитым во время нацистской оккупации."
+        "description": "Мемориал на восточной окраине Харькова посвящён евреям и другим людям, убитым во время нацистской оккупации.",
+        "history": "Мемориал посвящён людям, убитым во время нацистской оккупации Харькова.",
+        "look": "На открытом для посетителей участке начните с мемориального знака и прочитайте надписи, соблюдая тишину."
       }
+    },
+    "geo": {
+      "latitude": 49.9347861,
+      "longitude": 36.4487111
     }
   },
   {
@@ -516,22 +763,34 @@
     "copy": {
       "uk": {
         "name": "Центральний парк",
-        "description": "Довгі алеї поєднують зони відпочинку й атракціонів. Колишня назва парку досі трапляється на старих картах."
+        "description": "Довгі алеї поєднують зони відпочинку й атракціонів. Колишня назва парку досі трапляється на старих картах.",
+        "history": "Парк виріс із заміського міського саду, а згодом став майданчиком родинного дозвілля.",
+        "look": "Ідіть від входу на Сумській до головної алеї й оцініть, як регулярна вісь розходиться до зон атракціонів."
       },
       "en": {
         "name": "Central Park",
-        "description": "Long avenues link landscaped areas and amusement rides. Older maps may still use the park’s former name."
+        "description": "Long avenues link landscaped areas and amusement rides. Older maps may still use the park’s former name.",
+        "history": "The park began as an outlying city garden and later developed into a family recreation park.",
+        "look": "Start at the Sumska entrance and follow the main avenue to see where its formal axis branches towards the rides."
       },
       "zh": {
         "name": "哈尔科夫中央公园",
-        "description": "长长的林荫道连接休闲区与游乐设施，旧地图上仍可能沿用公园的旧名。"
+        "description": "长长的林荫道连接休闲区与游乐设施，旧地图上仍可能沿用公园的旧名。",
+        "history": "这里原为近郊城市花园，后来发展成家庭休闲公园。",
+        "look": "从苏姆斯卡街入口走上主林荫道，看笔直的轴线怎样分向不同游乐区域。"
       },
       "ru": {
         "name": "Центральный парк",
-        "description": "Длинные аллеи соединяют зоны отдыха и аттракционов. На старых картах встречается прежнее название парка."
+        "description": "Длинные аллеи соединяют зоны отдыха и аттракционов. На старых картах встречается прежнее название парка.",
+        "history": "Парк вырос из загородного городского сада и со временем стал местом семейного отдыха.",
+        "look": "От входа на Сумской пройдите по главной аллее и посмотрите, где её ось разветвляется к аттракционам."
       }
     },
-    "official": "https://infocity.kharkiv.ua/wp-content/uploads/2023/06/40_75_oficialnoye-prilojenie_2023_.indd_.pdf#page=37"
+    "official": "https://infocity.kharkiv.ua/wp-content/uploads/2023/06/40_75_oficialnoye-prilojenie_2023_.indd_.pdf#page=37",
+    "geo": {
+      "latitude": 50.02,
+      "longitude": 36.245
+    }
   },
   {
     "slug": "shevchenko-garden",
@@ -542,22 +801,34 @@
     "copy": {
       "uk": {
         "name": "Сад імені Шевченка",
-        "description": "Алеї міського саду ведуть від пам’ятника Шевченку до боку університету й зоопарку."
+        "description": "Алеї міського саду ведуть від пам’ятника Шевченку до боку університету й зоопарку.",
+        "history": "Сад починався як університетський зелений простір, а пам’ятник Шевченку став його міським орієнтиром.",
+        "look": "Почніть від пам’ятника на Сумській і пройдіть алеєю до каскадної частини, якщо прохід відкритий."
       },
       "en": {
         "name": "Shevchenko Garden",
-        "description": "The garden paths lead from the Shevchenko monument towards the university and zoo side."
+        "description": "The garden paths lead from the Shevchenko monument towards the university and zoo side.",
+        "history": "The garden began as a university green space. The Shevchenko monument later became its city landmark.",
+        "look": "Start at the monument on Sumska Street and follow a path towards the cascade area when access is open."
       },
       "zh": {
         "name": "舍甫琴科城市花园",
-        "description": "花园步道从舍甫琴科纪念碑延伸至大学和动物园一侧。"
+        "description": "花园步道从舍甫琴科纪念碑延伸至大学和动物园一侧。",
+        "history": "花园最初是大学绿地，舍甫琴科纪念碑后来成为城市地标。",
+        "look": "从苏姆斯卡街的纪念碑进入，通行开放时沿步道往阶梯水景一侧走。"
       },
       "ru": {
         "name": "Сад имени Шевченко",
-        "description": "Аллеи сада ведут от памятника Шевченко в сторону университета и зоопарка."
+        "description": "Аллеи сада ведут от памятника Шевченко в сторону университета и зоопарка.",
+        "history": "Сад начинался как университетская зелёная территория, а памятник Шевченко стал городским ориентиром.",
+        "look": "Начните у памятника на Сумской и пройдите по аллее к каскаду, если проход открыт."
       }
     },
-    "official": "https://amcu.gov.ua/storage/app/uploads/public/620/b59/6c4/620b596c412bb301122869.pdf#page=4"
+    "official": "https://amcu.gov.ua/storage/app/uploads/public/620/b59/6c4/620b596c412bb301122869.pdf#page=4",
+    "additionalPhoto": {
+      "path": "/images/nearby/shevchenko-garden-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%B4%D1%83%D0%B1_%D0%B1%D1%96%D0%BB%D1%8F_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%A2.%D0%93.%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA.jpg"
+    }
   },
   {
     "slug": "karazin-botanical-garden",
@@ -568,19 +839,27 @@
     "copy": {
       "uk": {
         "name": "Ботанічний сад Каразінського університету",
-        "description": "Павлопільська ділянка університетського ботсаду межує із Саржиним Яром. Для відвідування має значення саме ця адреса."
+        "description": "Павлопільська ділянка університетського ботсаду межує із Саржиним Яром. Для відвідування має значення саме ця адреса.",
+        "history": "Університетський ботсад веде історію з початку XIX століття. Ділянка на Павловому Полі прилягає до Саржиного Яру.",
+        "look": "Для цієї ділянки шукайте адресу Отакара Яроша, 24, і йдіть лише доступною доріжкою між колекційними посадками."
       },
       "en": {
         "name": "Karazin University Botanical Garden",
-        "description": "The Pavlove Pole site of the university botanical garden borders Sarzhyn Yar. Use this site name when looking up access."
+        "description": "The Pavlove Pole site of the university botanical garden borders Sarzhyn Yar. Use this site name when looking up access.",
+        "history": "The university botanical garden dates to the early nineteenth century. Its Pavlove Pole site borders Sarzhyn Yar.",
+        "look": "Use Otakara Yarosha Street 24 for this site, and follow only an open path between planted collections."
       },
       "zh": {
         "name": "卡拉津大学植物园",
-        "description": "大学植物园位于帕夫洛韦波莱的园区与萨尔任亚尔相邻。查询入园信息时请认准这处园区。"
+        "description": "大学植物园位于帕夫洛韦波莱的园区与萨尔任亚尔相邻。查询入园信息时请认准这处园区。",
+        "history": "大学植物园的历史可追溯至19世纪初。这里介绍的是紧邻萨尔任亚尔的帕夫洛韦波莱园区。",
+        "look": "导航认准奥塔卡拉·亚罗沙街24号，入园后沿开放步道观察两旁的植物收藏。"
       },
       "ru": {
         "name": "Ботанический сад Каразинского университета",
-        "description": "Участок университетского ботсада на Павловом Поле граничит с Саржиным Яром. Для посещения нужен адрес именно этого участка."
+        "description": "Участок университетского ботсада на Павловом Поле граничит с Саржиным Яром. Для посещения нужен адрес именно этого участка.",
+        "history": "Университетский ботсад ведёт историю с начала XIX века. Участок на Павловом Поле примыкает к Саржину Яру.",
+        "look": "Для этого участка ищите Отакара Яроша, 24, и пользуйтесь открытой дорожкой среди коллекционных посадок."
       }
     },
     "official": "https://karazin.ua/universitet/structure/naukovi-ustanovy/botanichnyi-sad/"
@@ -594,19 +873,27 @@
     "copy": {
       "uk": {
         "name": "Харківський лісопарк",
-        "description": "Лісопарк займає великий лісовий масив на півночі міста й має кілька підходів з різних районів."
+        "description": "Лісопарк займає великий лісовий масив на півночі міста й має кілька підходів з різних районів.",
+        "history": "У північному лісовому масиві збереглися ділянки природного широколистяного лісу.",
+        "look": "Запам’ятайте обраний вхід і знімайте силуети дерев з відкритої, дозволеної доріжки."
       },
       "en": {
         "name": "Kharkiv Forest Park",
-        "description": "This large woodland in northern Kharkiv has approaches from several neighbourhoods."
+        "description": "This large woodland in northern Kharkiv has approaches from several neighbourhoods.",
+        "history": "The northern forest belt retains stretches of natural broadleaf woodland.",
+        "look": "Note the entrance you used and photograph the tree canopy from an open, permitted path."
       },
       "zh": {
         "name": "哈尔科夫森林公园",
-        "description": "这片位于哈尔科夫北部的大片林地，可从多个街区接近。"
+        "description": "这片位于哈尔科夫北部的大片林地，可从多个街区接近。",
+        "history": "北部林带保留着自然阔叶林。",
+        "look": "记下进入林区的位置，只在明确开放的步道上活动，可以从路上仰拍树冠的轮廓。"
       },
       "ru": {
         "name": "Харьковский лесопарк",
-        "description": "Лесопарк занимает большой массив на севере города, к которому подходят дороги из нескольких районов."
+        "description": "Лесопарк занимает большой массив на севере города, к которому подходят дороги из нескольких районов.",
+        "history": "В северном лесном массиве сохранились участки естественного широколиственного леса.",
+        "look": "Запомните выбранный вход и снимайте кроны с открытой разрешённой дорожки."
       }
     },
     "official": "https://amcu.gov.ua/storage/app/uploads/public/620/b59/6c4/620b596c412bb301122869.pdf#page=4"
@@ -620,19 +907,27 @@
     "copy": {
       "uk": {
         "name": "Фельдман Екопарк",
-        "description": "Екопарк біля Лісного поєднує зоологічну колекцію з програмами догляду за тваринами."
+        "description": "Екопарк біля Лісного поєднує зоологічну колекцію з програмами догляду за тваринами.",
+        "history": "Екопарк біля Лісного розвивався навколо догляду за тваринами й природоосвітніх програм.",
+        "look": "Перед виїздом звірте саме адресу Лісного й актуальну схему входів; біля вольєрів знімайте без спалаху."
       },
       "en": {
         "name": "Feldman Ecopark",
-        "description": "The ecopark near Lisne combines a zoo collection with animal care programmes."
+        "description": "The ecopark near Lisne combines a zoo collection with animal care programmes.",
+        "history": "The ecopark near Lisne developed around animal care and nature education programmes.",
+        "look": "Confirm the Lisne address and current entrance layout before setting out, and avoid flash around the animals."
       },
       "zh": {
         "name": "费尔德曼生态公园",
-        "description": "利斯内村附近的生态公园兼有动物展区和动物照护项目。"
+        "description": "利斯内村附近的生态公园兼有动物展区和动物照护项目。",
+        "history": "利斯内村附近的园区围绕动物照护与自然教育发展。",
+        "look": "出发前核对利斯内村地址及当天可用的入口；动物展区拍照时避免闪光。"
       },
       "ru": {
         "name": "Фельдман Экопарк",
-        "description": "Экопарк возле Лесного объединяет зоологическую коллекцию и программы ухода за животными."
+        "description": "Экопарк возле Лесного объединяет зоологическую коллекцию и программы ухода за животными.",
+        "history": "Экопарк у Лесного развивался вокруг ухода за животными и природоохранного просвещения.",
+        "look": "Перед поездкой сверьте адрес в Лесном и актуальную схему входов, у вольеров не используйте вспышку."
       }
     },
     "official": "https://feldman-ecopark.com/"
@@ -646,20 +941,32 @@
     "copy": {
       "uk": {
         "name": "Стадіон «Металіст»",
-        "description": "Відкриті сталеві конструкції навісу вирізняють футбольний стадіон, що приймав матчі Євро-2012."
+        "description": "Відкриті сталеві конструкції навісу вирізняють футбольний стадіон, що приймав матчі Євро-2012.",
+        "history": "Стадіон перебудовували перед Євро-2012, коли Харків приймав матчі турніру.",
+        "look": "З боку Плеханівської огляньте зовнішні металеві опори, а для події звірте сектор і ворота на квитку."
       },
       "en": {
         "name": "Metalist Stadium",
-        "description": "Exposed steel canopy supports distinguish this football stadium, which hosted Euro 2012 matches."
+        "description": "Exposed steel canopy supports distinguish this football stadium, which hosted Euro 2012 matches.",
+        "history": "The stadium was rebuilt before Euro 2012, when Kharkiv hosted tournament matches.",
+        "look": "View the exposed steel supports from the street and check the gate and section on any event ticket."
       },
       "zh": {
         "name": "冶金工人体育场",
-        "description": "外露的钢结构支承着球场顶棚，这里曾承办 2012 年欧洲杯赛事。"
+        "description": "外露的钢结构支承着球场顶棚，这里曾承办 2012 年欧洲杯赛事。",
+        "history": "哈尔科夫承办2012年欧洲杯比赛前，对体育场进行了改建。",
+        "look": "从街道一侧观察外露钢支撑，遇有活动按门票核对看台区与入场门。"
       },
       "ru": {
         "name": "Стадион «Металлист»",
-        "description": "Открытые стальные опоры навеса отличают футбольный стадион, принимавший матчи Евро-2012."
+        "description": "Открытые стальные опоры навеса отличают футбольный стадион, принимавший матчи Евро-2012.",
+        "history": "Стадион перестроили к Евро-2012, когда Харьков принимал матчи турнира.",
+        "look": "Со стороны улицы осмотрите металлические опоры, а для мероприятия сверьте сектор и вход в билете."
       }
+    },
+    "geo": {
+      "latitude": 49.98083,
+      "longitude": 36.26167
     }
   },
   {
@@ -671,20 +978,32 @@
     "copy": {
       "uk": {
         "name": "Харківська соборна мечеть",
-        "description": "Мінарет позначає мечеть на Ярославській вулиці на захід від Лопані."
+        "description": "Мінарет позначає мечеть на Ярославській вулиці на захід від Лопані.",
+        "history": "Сучасна мечеть продовжує історію мусульманської громади цього району.",
+        "look": "На Ярославській шукайте мінарет за огорожею й дотримуйтеся вказівок громади щодо входу та фото."
       },
       "en": {
         "name": "Kharkiv Cathedral Mosque",
-        "description": "The minaret marks the mosque on Yaroslavska Street west of the Lopan River."
+        "description": "The minaret marks the mosque on Yaroslavska Street west of the Lopan River.",
+        "history": "The present mosque continues the history of the local Muslim community.",
+        "look": "On Yaroslavska Street, look for the minaret above the boundary wall and follow community guidance on entry and photography."
       },
       "zh": {
         "name": "哈尔科夫中央清真寺",
-        "description": "宣礼塔标示着洛潘河西侧雅罗斯拉夫斯卡街上的这座清真寺。"
+        "description": "宣礼塔标示着洛潘河西侧雅罗斯拉夫斯卡街上的这座清真寺。",
+        "history": "现存清真寺延续了这一街区的穆斯林社群历史。",
+        "look": "在雅罗斯拉夫斯卡街找围墙上方的宣礼塔，入内和拍照遵守社群指引。"
       },
       "ru": {
         "name": "Харьковская соборная мечеть",
-        "description": "Минарет обозначает мечеть на Ярославской улице к западу от Лопани."
+        "description": "Минарет обозначает мечеть на Ярославской улице к западу от Лопани.",
+        "history": "Современная мечеть продолжает историю мусульманской общины района.",
+        "look": "На Ярославской найдите минарет над оградой и следуйте указаниям общины по входу и съёмке."
       }
+    },
+    "geo": {
+      "latitude": 49.98528,
+      "longitude": 36.22028
     }
   },
   {
@@ -696,19 +1015,27 @@
     "copy": {
       "uk": {
         "name": "Харківська міська рада",
-        "description": "Фасад міської ради задає масштаб забудови одного з боків майдану Конституції."
+        "description": "Фасад міської ради задає масштаб забудови одного з боків майдану Конституції.",
+        "history": "Будинок міської ради входить до історичної забудови майдану Конституції.",
+        "look": "Оглядайте фасад з боку площі, звертаючи увагу на наріжні частини, і тримайтеся громадської зони."
       },
       "en": {
         "name": "Kharkiv City Hall",
-        "description": "The city hall façade sets the scale of one side of Constitution Square."
+        "description": "The city hall façade sets the scale of one side of Constitution Square.",
+        "history": "City Hall forms part of Constitution Square’s historic street frontage.",
+        "look": "View the corner sections from the square and stay within the public pedestrian area."
       },
       "zh": {
         "name": "哈尔科夫市政厅",
-        "description": "市政厅的立面塑造了宪法广场一侧的建筑尺度。"
+        "description": "市政厅的立面塑造了宪法广场一侧的建筑尺度。",
+        "history": "市政厅是宪法广场历史街面的组成部分。",
+        "look": "从广场公共人行区域观察楼体转角如何收边，不必进入办公楼。"
       },
       "ru": {
         "name": "Харьковский городской совет",
-        "description": "Фасад городского совета задаёт масштаб застройки одной стороны площади Конституции."
+        "description": "Фасад городского совета задаёт масштаб застройки одной стороны площади Конституции.",
+        "history": "Здание городского совета входит в историческую застройку площади Конституции.",
+        "look": "Осматривайте угловые части фасада со стороны площади, оставаясь в общественной пешеходной зоне."
       }
     },
     "official": "https://city.kharkiv.ua/"
@@ -722,20 +1049,32 @@
     "copy": {
       "uk": {
         "name": "Сквер «Стрілка»",
-        "description": "Зі скверу видно, як річка Харків впадає в Лопань, і як пішохідний міст зв’язує набережні."
+        "description": "Зі скверу видно, як річка Харків впадає в Лопань, і як пішохідний міст зв’язує набережні.",
+        "history": "Місце злиття двох річок дає зрозуміти, як історичний центр розташований відносно води.",
+        "look": "З доступної набережної знайдіть точку, де видно обидва русла, і використайте міст як орієнтир у кадрі."
       },
       "en": {
         "name": "Strilka Park",
-        "description": "The park overlooks the Kharkiv River joining the Lopan and the footbridge linking the embankments."
+        "description": "The park overlooks the Kharkiv River joining the Lopan and the footbridge linking the embankments.",
+        "history": "The confluence shows how Kharkiv’s historic centre sits in relation to its rivers.",
+        "look": "From an accessible embankment, find a position where both channels are visible and use the bridge as a reference line."
       },
       "zh": {
         "name": "斯特里尔卡河滨公园",
-        "description": "从公园可以看到哈尔科夫河汇入洛潘河，以及连接两岸步道的行人桥。"
+        "description": "从公园可以看到哈尔科夫河汇入洛潘河，以及连接两岸步道的行人桥。",
+        "history": "两河交汇处让人看清老城与水系的相对位置。",
+        "look": "从开放的河滨步道找能看见两条河道的位置，用步行桥作为构图线。"
       },
       "ru": {
         "name": "Сквер «Стрелка»",
-        "description": "Из сквера видно, как река Харьков впадает в Лопань и как пешеходный мост связывает набережные."
+        "description": "Из сквера видно, как река Харьков впадает в Лопань и как пешеходный мост связывает набережные.",
+        "history": "Слияние двух рек показывает, как исторический центр расположен относительно воды.",
+        "look": "На доступной набережной найдите точку, где видны оба русла, и используйте мост как линию в кадре."
       }
+    },
+    "additionalPhoto": {
+      "path": "/images/nearby/strilka-square-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kharkivstrelka.jpg"
     }
   },
   {
@@ -747,19 +1086,27 @@
     "copy": {
       "uk": {
         "name": "Павлівський майдан",
-        "description": "Площа лежить між історичним торговим центром і спуском до Лопані. Палац праці формує один з її фасадів."
+        "description": "Площа лежить між історичним торговим центром і спуском до Лопані. Палац праці формує один з її фасадів.",
+        "history": "Площа належить до історичної торгової частини міста й веде в бік Лопані.",
+        "look": "З пішохідного краю майдану порівняйте довгий фасад Палацу праці з перспективою вулиці до річки."
       },
       "en": {
         "name": "Pavlivska Square",
-        "description": "The square lies between the historic commercial centre and the descent to the Lopan. The Palace of Labour fronts one side."
+        "description": "The square lies between the historic commercial centre and the descent to the Lopan. The Palace of Labour fronts one side.",
+        "history": "The square belongs to the historic commercial district and opens towards the Lopan.",
+        "look": "From the pedestrian edge, compare the long Palace of Labour façade with the street perspective towards the river."
       },
       "zh": {
         "name": "帕夫利夫斯卡广场",
-        "description": "广场位于历史商业中心与通向洛潘河的下坡路之间，劳动宫构成广场一侧的主要立面。"
+        "description": "广场位于历史商业中心与通向洛潘河的下坡路之间，劳动宫构成广场一侧的主要立面。",
+        "history": "广场属于老城商业区，街道从这里伸向洛潘河。",
+        "look": "站在广场人行区，比较劳动宫延展的立面与向河边下行的街景。"
       },
       "ru": {
         "name": "Павловская площадь",
-        "description": "Площадь лежит между историческим торговым центром и спуском к Лопани. Одну сторону формирует Дворец труда."
+        "description": "Площадь лежит между историческим торговым центром и спуском к Лопани. Одну сторону формирует Дворец труда.",
+        "history": "Площадь относится к исторической торговой части города и выходит в сторону Лопани.",
+        "look": "С пешеходного края сравните длинный фасад Дворца труда с перспективой улицы к реке."
       }
     }
   },
@@ -772,20 +1119,32 @@
     "copy": {
       "uk": {
         "name": "Молодіжний парк",
-        "description": "Міський парк на місці колишнього кладовища зберігає окремі меморіали серед прогулянкових доріжок."
+        "description": "Міський парк на місці колишнього кладовища зберігає окремі меморіали серед прогулянкових доріжок.",
+        "history": "Парк створили на території колишнього міського кладовища, де збереглися окремі пам’ятні місця.",
+        "look": "Від вулиці Сковороди йдіть відкритою алеєю й відрізняйте меморіальні ділянки від звичайної зони відпочинку."
       },
       "en": {
         "name": "Molodizhnyi Park",
-        "description": "Built on a former cemetery, the park retains individual memorials among its walking paths."
+        "description": "Built on a former cemetery, the park retains individual memorials among its walking paths.",
+        "history": "The park occupies a former municipal cemetery and preserves individual memorial sites.",
+        "look": "Enter from the Skovorody Street side and distinguish the memorial areas from ordinary recreation space as you follow an open path."
       },
       "zh": {
         "name": "哈尔科夫青年公园",
-        "description": "公园坐落在原墓园旧址上，散步小径之间仍保留着部分纪念设施。"
+        "description": "公园坐落在原墓园旧址上，散步小径之间仍保留着部分纪念设施。",
+        "history": "公园建于原市立墓园用地，仍保留个别纪念地点。",
+        "look": "从斯科沃罗达街一侧沿开放步道进入，注意步道之间的纪念设施和普通休憩区的区别。"
       },
       "ru": {
         "name": "Молодёжный парк",
-        "description": "Парк на месте бывшего кладбища сохраняет отдельные мемориалы среди прогулочных дорожек."
+        "description": "Парк на месте бывшего кладбища сохраняет отдельные мемориалы среди прогулочных дорожек.",
+        "history": "Парк создан на месте бывшего городского кладбища, где сохранились отдельные памятные места.",
+        "look": "Со стороны улицы Сковороды идите по открытой аллее и отличайте мемориальные участки от обычной зоны отдыха."
       }
+    },
+    "additionalPhoto": {
+      "path": "/images/nearby/molodizhnyi-park-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kharkiv%2C_Molodizhnyi_Park_-02.jpg"
     }
   },
   {
@@ -797,20 +1156,32 @@
     "copy": {
       "uk": {
         "name": "Парк імені Квітки-Основ’яненка",
-        "description": "Зелена зона в Основі носить ім’я письменника Григорія Квітки-Основ’яненка, пов’язаного з історією цього району."
+        "description": "Зелена зона в Основі носить ім’я письменника Григорія Квітки-Основ’яненка, пов’язаного з історією цього району.",
+        "history": "Назва парку нагадує про зв’язок письменника Григорія Квітки-Основ’яненка з Основою.",
+        "look": "Шукайте вхід саме в районі Основа; на алеї включіть у кадр старі дерева й лінію доріжки."
       },
       "en": {
         "name": "Kvitka-Osnovianenko Park",
-        "description": "This green space in Osnova takes its name from writer Hryhorii Kvitka-Osnovianenko, whose life was tied to the district."
+        "description": "This green space in Osnova takes its name from writer Hryhorii Kvitka-Osnovianenko, whose life was tied to the district.",
+        "history": "The park name recalls writer Hryhorii Kvitka-Osnovianenko’s ties to Osnova.",
+        "look": "Look for the entrance in the Osnova neighbourhood and use the older trees and pathway together in your frame."
       },
       "zh": {
         "name": "克维特卡－奥斯诺维亚年科公园",
-        "description": "奥斯诺瓦区的这片绿地以与当地历史关系密切的作家赫里霍里·克维特卡－奥斯诺维亚年科命名。"
+        "description": "奥斯诺瓦区的这片绿地以与当地历史关系密切的作家赫里霍里·克维特卡－奥斯诺维亚年科命名。",
+        "history": "园名纪念与奥斯诺瓦渊源深厚的作家赫里霍里·克维特卡－奥斯诺维亚年科。",
+        "look": "在奥斯诺瓦街区核对入口，拍摄时把老树和步道走向放进同一画面。"
       },
       "ru": {
         "name": "Парк имени Квитки-Основьяненко",
-        "description": "Зелёная зона в Основе названа в честь писателя Григория Квитки-Основьяненко, связанного с историей района."
+        "description": "Зелёная зона в Основе названа в честь писателя Григория Квитки-Основьяненко, связанного с историей района.",
+        "history": "Название парка напоминает о связи писателя Григория Квитки-Основьяненко с Основой.",
+        "look": "Ищите вход именно в районе Основа, а на аллее включите в кадр старые деревья и линию дорожки."
       }
+    },
+    "additionalPhoto": {
+      "path": "/images/nearby/kvitka-park-detail.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kvitka-Osnovyanenko_Park_Kharkiv_Old_Oak.jpg"
     }
   },
   {
@@ -822,19 +1193,27 @@
     "copy": {
       "uk": {
         "name": "Парк «Зелений Гай»",
-        "description": "Парк у східній частині міста слугує місцевою зеленою зоною району ХТЗ."
+        "description": "Парк у східній частині міста слугує місцевою зеленою зоною району ХТЗ.",
+        "history": "Парк пов’язаний із житловою забудовою східного району ХТЗ.",
+        "look": "Почніть з головної доріжки, відзначте переходи між відкритими майданчиками й затіненими алеями."
       },
       "en": {
         "name": "Zelenyi Hai Park",
-        "description": "The park serves the KhTZ neighbourhood in eastern Kharkiv."
+        "description": "The park serves the KhTZ neighbourhood in eastern Kharkiv.",
+        "history": "The park is part of the landscape of the eastern KhTZ residential district.",
+        "look": "Follow the main path and notice the transitions between open paved areas and shaded avenues."
       },
       "zh": {
         "name": "绿林公园",
-        "description": "这座公园是哈尔科夫东部拖拉机厂街区的社区绿地。"
+        "description": "这座公园是哈尔科夫东部拖拉机厂街区的社区绿地。",
+        "history": "这片公园与东部拖拉机厂工人住宅区的城市发展相连。",
+        "look": "沿主步道走，观察开阔铺装活动区与林荫小径之间的转换。"
       },
       "ru": {
         "name": "Парк «Зелёный Гай»",
-        "description": "Парк в восточной части города служит зелёной зоной района ХТЗ."
+        "description": "Парк в восточной части города служит зелёной зоной района ХТЗ.",
+        "history": "Парк связан с жилой застройкой восточного района ХТЗ.",
+        "look": "Начните с главной дорожки и отметьте переходы между открытыми площадками и тенистыми аллеями."
       }
     }
   },
@@ -847,20 +1226,32 @@
     "copy": {
       "uk": {
         "name": "Харківський планетарій імені Юрія Гагаріна",
-        "description": "Зоряна зала планетарію призначена для програм з астрономії та показів під куполом."
+        "description": "Зоряна зала планетарію призначена для програм з астрономії та показів під куполом.",
+        "history": "Планетарій облаштували в історичній будівлі колишньої синагоги у провулку Кравцова.",
+        "look": "Огляньте фасад з провулка, а перед входом звірте тривалість і тему саме обраного сеансу."
       },
       "en": {
         "name": "Kharkiv Planetarium",
-        "description": "The planetarium’s star theatre is designed for astronomy programmes and dome presentations."
+        "description": "The planetarium’s star theatre is designed for astronomy programmes and dome presentations.",
+        "history": "The planetarium occupies a former synagogue in Kravtsova Lane.",
+        "look": "View the historic façade from the lane and check the subject and duration of the specific dome programme before entering."
       },
       "zh": {
         "name": "哈尔科夫天文馆",
-        "description": "天文馆的星空厅用于天文学课程和穹顶放映。"
+        "description": "天文馆的星空厅用于天文学课程和穹顶放映。",
+        "history": "天文馆设在克拉夫佐瓦巷一座由旧犹太会堂改成的建筑内。",
+        "look": "先从巷中看历史立面，再确认当场穹顶放映的主题与时长。"
       },
       "ru": {
         "name": "Харьковский планетарий имени Юрия Гагарина",
-        "description": "Звёздный зал планетария предназначен для астрономических программ и показов под куполом."
+        "description": "Звёздный зал планетария предназначен для астрономических программ и показов под куполом.",
+        "history": "Планетарий расположен в бывшей синагоге в переулке Кравцова.",
+        "look": "Осмотрите исторический фасад из переулка и перед входом уточните тему и длительность выбранного сеанса."
       }
+    },
+    "geo": {
+      "latitude": 49.9959097,
+      "longitude": 36.2283836
     }
   },
   {
@@ -872,20 +1263,32 @@
     "copy": {
       "uk": {
         "name": "Театр ляльок імені В. А. Афанасьєва",
-        "description": "Театр ляльок займає колишню банківську будівлю на майдані Конституції."
+        "description": "Театр ляльок займає колишню банківську будівлю на майдані Конституції.",
+        "history": "Театр ляльок зайняв колишню банківську будівлю на майдані Конституції.",
+        "look": "З площі зверніть увагу на симетрію фасаду, а для вистави перевірте вікову рекомендацію в афіші."
       },
       "en": {
         "name": "Kharkiv Puppet Theatre",
-        "description": "The puppet theatre occupies a former bank building on Constitution Square."
+        "description": "The puppet theatre occupies a former bank building on Constitution Square.",
+        "history": "The puppet theatre took over a former bank building on Constitution Square.",
+        "look": "Look at the symmetry of the façade from the square, then check the recommended audience age for the performance."
       },
       "zh": {
         "name": "哈尔科夫阿法纳西耶夫木偶剧院",
-        "description": "这家木偶剧院位于宪法广场上一座由银行旧楼改成的建筑内。"
+        "description": "这家木偶剧院位于宪法广场上一座由银行旧楼改成的建筑内。",
+        "history": "木偶剧院利用宪法广场上的旧银行楼开设。",
+        "look": "从广场看立面的对称布局；带孩子看戏时，在节目公告里确认建议年龄。"
       },
       "ru": {
         "name": "Харьковский театр кукол имени В. А. Афанасьева",
-        "description": "Театр кукол занимает здание бывшего банка на площади Конституции."
+        "description": "Театр кукол занимает здание бывшего банка на площади Конституции.",
+        "history": "Театр кукол занял бывшее банковское здание на площади Конституции.",
+        "look": "С площади оцените симметрию фасада, а для спектакля проверьте возрастную рекомендацию в афише."
       }
+    },
+    "geo": {
+      "latitude": 49.992,
+      "longitude": 36.2326
     }
   },
   {
@@ -897,20 +1300,33 @@
     "copy": {
       "uk": {
         "name": "Харківський державний цирк",
-        "description": "Круглий об’єм цирку читається з площі Ірини Бугримової біля набережної Лопані."
+        "description": "Круглий об’єм цирку читається з площі Ірини Бугримової біля набережної Лопані.",
+        "history": "Нинішній круглий корпус продовжив циркову традицію міста в новій будівлі на початку 1970-х.",
+        "look": "З площі Ірини Бугримової зніміть вигин корпусу й покрівлю в одному кадрі; вхід на подію звірте за афішею."
       },
       "en": {
         "name": "Kharkiv State Circus",
-        "description": "The circular circus building is visible from Iryna Buhrymova Square near the Lopan embankment."
+        "description": "The circular circus building is visible from Iryna Buhrymova Square near the Lopan embankment.",
+        "history": "The present circular building continued Kharkiv’s circus tradition in new premises in the early 1970s.",
+        "look": "From Iryna Buhrymova Square, frame the curved wall and roof together and check the event listing for access."
       },
       "zh": {
         "name": "哈尔科夫国立马戏团",
-        "description": "从洛潘河滨附近的伊琳娜·布赫里莫娃广场，可以看到马戏团的圆形建筑。"
+        "description": "从洛潘河滨附近的伊琳娜·布赫里莫娃广场，可以看到马戏团的圆形建筑。",
+        "history": "这座圆形场馆于20世纪70年代初承接了哈尔科夫的马戏演出传统。",
+        "look": "站在布赫里莫娃广场，把弧形墙面和屋顶放进同一画面；入场按具体活动公告。"
       },
       "ru": {
         "name": "Харьковский государственный цирк",
-        "description": "Круглое здание цирка видно с площади Ирины Бугримовой у набережной Лопани."
+        "description": "Круглое здание цирка видно с площади Ирины Бугримовой у набережной Лопани.",
+        "history": "Нынешнее круглое здание продолжило цирковую традицию города в новом корпусе в начале 1970-х.",
+        "look": "С площади Ирины Бугримовой снимите изгиб стены и кровлю вместе, а вход на событие сверьте по афише."
       }
-    }
+    },
+    "geo": {
+      "latitude": 49.982222222222,
+      "longitude": 36.228888888889
+    },
+    "official": "https://mcsc.gov.ua/files/pdf/%D0%A3%D0%BC%D0%BE%D0%B2%D0%B8-%D0%BF%D1%80%D0%B0%D1%86%D1%96-%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B8%CC%86-%D1%86%D0%B8%D1%80%D0%BA-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%BE.pdf"
   }
 ]

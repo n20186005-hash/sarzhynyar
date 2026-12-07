@@ -1,0 +1,48 @@
+import type { Locale } from '@/i18n/routing';
+
+export const editorialUi = {
+  uk: {
+    archive: 'Історичне фото',
+    title: 'Що відвідати поруч', all: 'Усі пам’ятки Харкова', directions: 'Прокласти маршрут до місця',
+    walk: 'Пішохідний маршрут', tips: 'Поради для відвідування', observe: 'На що звернути увагу?',
+    managed: 'Установа або служба, що відповідає за місце', photography: 'Де зробити загальний кадр?',
+    public: 'Умови доступу до громадського простору публікує міська влада. Правила сусідніх закладів діють окремо.',
+    worship: 'Порядок відвідування, богослужінь і зйомки визначає релігійна громада.',
+    venue: 'За проведення події й допуск глядачів відповідає організатор, зазначений в афіші.',
+    building: 'Зовнішній огляд можливий із громадського простору. Доступ усередину визначає користувач будівлі.',
+    memorial: 'Про відкриті ділянки меморіалу та організоване відвідування звіряйте місцеві офіційні повідомлення.',
+  },
+  en: {
+    archive: 'Historic photograph',
+    title: 'Explore nearby', all: 'All Kharkiv attractions', directions: 'Get directions to this place',
+    walk: 'Walking directions', tips: 'Visiting tips', observe: 'What details should I look for?',
+    managed: 'Responsible institution or service', photography: 'Where can I frame an overview?',
+    public: 'The city publishes rules for access to the public area. Neighbouring venues set their own rules.',
+    worship: 'The religious community sets visiting, worship and photography arrangements.',
+    venue: 'The event organiser listed in the programme handles admission for that event.',
+    building: 'View the exterior from public space. The building’s occupants control access to the interior.',
+    memorial: 'Consult local official announcements about open areas of the memorial and organised visits.',
+  },
+  zh: {
+    archive: '历史照片',
+    title: '周边游览', all: '查看全部哈尔科夫景点', directions: '导航到此景点',
+    walk: '步行导航', tips: '游览建议', observe: '到现场可以重点看什么？',
+    managed: '管理或维护机构', photography: '在哪里拍摄整体景观？',
+    public: '公共区域的通行安排由市政部门发布。邻近场馆各自负责本场馆的入场安排。',
+    worship: '开放接待、礼拜和现场拍摄由宗教团体安排。',
+    venue: '观众入场由节目公告中列明的主办方负责。',
+    building: '从公共区域可看建筑外观，室内出入由使用该建筑的机构或住户安排。',
+    memorial: '纪念地开放区域及团体参观安排请查阅当地官方公告。',
+  },
+  ru: {
+    archive: 'Историческое фото',
+    title: 'Что посмотреть поблизости', all: 'Все достопримечательности Харькова', directions: 'Проложить маршрут к месту',
+    walk: 'Пеший маршрут', tips: 'Советы для посещения', observe: 'На какие детали обратить внимание?',
+    managed: 'Ответственное учреждение или служба', photography: 'Откуда лучше снять общий вид?',
+    public: 'Правила доступа к общественной территории публикует город. Соседние учреждения устанавливают свои правила.',
+    worship: 'Посещение, богослужения и фотосъёмку регулирует религиозная община.',
+    venue: 'За допуск публики отвечает организатор мероприятия, указанный в афише.',
+    building: 'Фасад можно осмотреть из общественного пространства. Доступ внутрь определяют пользователи здания.',
+    memorial: 'Открытые участки мемориала и порядок организованного посещения уточняйте по официальным местным сообщениям.',
+  },
+} satisfies Record<Locale, Record<string, string>>;

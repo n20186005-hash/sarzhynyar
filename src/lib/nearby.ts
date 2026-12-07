@@ -9,8 +9,10 @@ type Attraction = {
   address: string;
   source: string;
   photoSource: string;
+  additionalPhoto?: { path: string; source: string };
   official?: string;
-  copy: Record<Locale, { name: string; description: string }>;
+  geo?: { latitude: number; longitude: number };
+  copy: Record<Locale, { name: string; description: string; history: string; look: string }>;
 };
 
 export const nearbyAttractions = data as Attraction[];
@@ -24,9 +26,17 @@ export function attractionLanguages(slug: string) {
   };
 }
 
-export function attractionMap(place: Attraction) {
+function mapDestination(place: Attraction) {
   const location = place.slug === 'feldman-ecopark' ? 'Лісне, Харківська область' : 'Харків';
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.copy.uk.name}, ${place.address}, ${location}, Україна`)}`;
+  return encodeURIComponent([place.copy.uk.name, place.address, location, 'Україна'].join(', '));
+}
+
+export function attractionMap(place: Attraction) {
+  return 'https://www.google.com/maps/search/?api=1&query=' + mapDestination(place);
+}
+
+export function attractionDirections(place: Attraction, walking = false) {
+  return 'https://www.google.com/maps/dir/?api=1&destination=' + mapDestination(place) + (walking ? '&travelmode=walking' : '');
 }
 
 export const attractionImage = (slug: string) => `/images/nearby/${slug}.webp`;

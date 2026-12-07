@@ -2,6 +2,10 @@ import type { Locale } from '@/i18n/routing';
 
 type Names = Record<Locale, string>;
 export const operators: Record<string, Names> = {
+  'intercession-cathedral': { uk: 'Свято-Покровський чоловічий монастир', en: 'Holy Intercession Monastery', zh: '圣母代祷修道院', ru: 'Свято-Покровский мужской монастырь' },
+  'catholic-assumption-cathedral': { uk: 'Харківсько-Запорізька дієцезія Римо-католицької церкви', en: 'Roman Catholic Diocese of Kharkiv–Zaporizhzhia', zh: '罗马天主教哈尔科夫－扎波罗热教区', ru: 'Харьковско-Запорожская епархия Римско-католической церкви' },
+  'kharkiv-circus': { uk: 'Державне підприємство «Харківський державний цирк»', en: 'Kharkiv State Circus state enterprise', zh: '哈尔科夫国立马戏团（国有机构）', ru: 'Государственное предприятие «Харьковский государственный цирк»' },
+  derzhprom: { uk: 'Обласне комунальне виробничо-експлуатаційне підприємство «Держпром»', en: 'Derzhprom Regional Municipal Operations Enterprise', zh: '哈尔科夫州「国家工业大楼」市政运营企业', ru: 'Областное коммунальное производственно-эксплуатационное предприятие «Госпром»' },
   'central-park': { uk: 'КП «Центральний парк» Харківської міської ради', en: 'Central Park municipal enterprise, Kharkiv City Council', zh: '哈尔科夫市议会中央公园市政企业', ru: 'КП «Центральный парк» Харьковского городского совета' },
   'shevchenko-garden': { uk: 'СКП «Харківзеленбуд» Харківської міської ради (догляд за зеленими насадженнями)', en: 'Kharkivzelenbud, Kharkiv City Council (grounds maintenance)', zh: '哈尔科夫市议会 Kharkivzelenbud（绿地养护）', ru: 'СКП «Харьковзеленстрой» Харьковского городского совета (уход за зелёными насаждениями)' },
   lisopark: { uk: 'СКП «Харківзеленбуд» Харківської міської ради (догляд за зеленими насадженнями)', en: 'Kharkivzelenbud, Kharkiv City Council (grounds maintenance)', zh: '哈尔科夫市议会 Kharkivzelenbud（绿地养护）', ru: 'СКП «Харьковзеленстрой» Харьковского городского совета (уход за зелёными насаждениями)' },
