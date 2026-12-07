@@ -3,9 +3,11 @@ import { categories } from '@/data/nearby-ui';
 import { routing, type Locale } from '@/i18n/routing';
 import { SITE } from './site';
 
+export type AttractionKind = keyof typeof categories;
+
 type Attraction = {
   slug: string;
-  kind: keyof typeof categories;
+  kind: AttractionKind;
   address: string;
   source: string;
   photoSource: string;

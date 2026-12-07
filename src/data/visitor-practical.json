@@ -1,0 +1,848 @@
+{
+  "derzhprom": {
+    "faq": {
+      "zh": {
+        "question": "能从哪里看清空中连廊？",
+        "answer": "从自由广场公共人行区正对楼群看全貌，再向侧面移动，让连廊和下方的街道层次同时入镜。"
+      },
+      "en": {
+        "question": "Where can I see the skybridges clearly?",
+        "answer": "Start opposite the wings in the public part of Freedom Square, then move sideways to include the bridges and streets below."
+      },
+      "uk": {
+        "question": "Звідки видно переходи між корпусами?",
+        "answer": "Почніть у пішохідній частині майдану навпроти корпусів і змістіться вбік, щоб побачити переходи й вулиці під ними."
+      },
+      "ru": {
+        "question": "Откуда видны переходы между корпусами?",
+        "answer": "Начните в пешеходной части площади напротив корпусов и сместитесь в сторону, чтобы увидеть переходы и улицы под ними."
+      }
+    }
+  },
+  "freedom-square": {
+    "faq": {
+      "zh": {
+        "question": "自由广场和国家工业大楼可以同站游览吗？",
+        "answer": "可以。以地铁大学站或国家工业大楼站为起点，先看广场的开阔轴线，再在公共步行区域观察楼群。"
+      },
+      "en": {
+        "question": "Can I pair the square with Derzhprom?",
+        "answer": "Yes. Start at Universytet or Derzhprom metro and view the open axis before looking at the building from a public footway."
+      },
+      "uk": {
+        "question": "Чи можна поєднати площу з Держпромом?",
+        "answer": "Так. Вийдіть біля «Університету» або «Держпрому», огляньте вісь майдану й перейдіть до огляду корпусів з тротуару."
+      },
+      "ru": {
+        "question": "Можно ли совместить площадь с Госпромом?",
+        "answer": "Да. Выйдите у «Университета» или «Госпрома», осмотрите ось площади и корпуса с тротуара."
+      }
+    }
+  },
+  "mirror-stream": {
+    "faq": {
+      "zh": {
+        "question": "喷泉停水时还有什么可看？",
+        "answer": "白色亭子的曲线、拱脚和灰泥装饰仍看得见。隔苏姆斯卡街还能比较歌剧院的现代主义立面。"
+      },
+      "en": {
+        "question": "What is worth seeing when the water is off?",
+        "answer": "Look for the pavilion’s curved roof, arches and plasterwork, then compare the modernist opera house across Sumska Street."
+      },
+      "uk": {
+        "question": "Що оглянути без води у фонтані?",
+        "answer": "Роздивіться дах альтанки, арки та ліпнину, а через Сумську порівняйте модерністський фасад театру."
+      },
+      "ru": {
+        "question": "Что посмотреть, если фонтан выключен?",
+        "answer": "Рассмотрите крышу беседки, арки и лепнину, а через Сумскую сравните модернистский фасад театра."
+      }
+    }
+  },
+  "constitution-square": {
+    "faq": {
+      "zh": {
+        "question": "从哪边逛更容易辨认老城地标？",
+        "answer": "从历史博物馆侧开始，先认玻璃立面和独立纪念碑，再沿广场边看市政厅与木偶剧院。"
+      },
+      "en": {
+        "question": "Which side is easiest for orienting myself?",
+        "answer": "Start by the historical museum and Independence Monument, then follow the square’s edge towards City Hall and the puppet theatre."
+      },
+      "uk": {
+        "question": "З якого боку простіше зорієнтуватися?",
+        "answer": "Почніть біля музею й монумента Незалежності, потім ідіть краєм площі до міськради та театру ляльок."
+      },
+      "ru": {
+        "question": "С какой стороны проще сориентироваться?",
+        "answer": "Начните у музея и монумента Независимости, затем идите краем площади к горсовету и театру кукол."
+      }
+    }
+  },
+  "annunciation-cathedral": {
+    "faq": {
+      "zh": {
+        "question": "圣母领报主教座堂和圣母安息主教座堂是同一个地点吗？",
+        "answer": "分别在洛潘河两侧。领报主教座堂认准西岸广场上的红白条纹外墙，安息主教座堂在大学山上。"
+      },
+      "en": {
+        "question": "How do I distinguish Annunciation from Dormition Cathedral?",
+        "answer": "Annunciation is the striped cathedral on the west bank of the Lopan. Dormition stands on University Hill across the river."
+      },
+      "uk": {
+        "question": "Як відрізнити Благовіщенський собор від Успенського?",
+        "answer": "Благовіщенський має смугастий фасад на західному березі Лопані, Успенський стоїть на Університетській гірці."
+      },
+      "ru": {
+        "question": "Как отличить Благовещенский собор от Успенского?",
+        "answer": "Благовещенский выделяется полосатым фасадом на западном берегу Лопани, Успенский стоит на Университетской горке."
+      }
+    }
+  },
+  "dormition-cathedral": {
+    "faq": {
+      "zh": {
+        "question": "哪一部分最容易从河边辨认？",
+        "answer": "看亚历山大钟楼的高塔轮廓；上到大学街后再比较钟楼与较低的教堂主体。"
+      },
+      "en": {
+        "question": "What is easiest to identify from the river?",
+        "answer": "Look for the tall Alexander Bell Tower. On Universytetska Street, compare it with the lower church body."
+      },
+      "uk": {
+        "question": "Що найпростіше впізнати з боку річки?",
+        "answer": "Шукайте високу Олександрівську дзвіницю. На Університетській порівняйте її з нижчим корпусом храму."
+      },
+      "ru": {
+        "question": "Что проще всего узнать со стороны реки?",
+        "answer": "Ищите высокую Александровскую колокольню. На Университетской сравните её с более низким объёмом храма."
+      }
+    }
+  },
+  "intercession-cathedral": {
+    "faq": {
+      "zh": {
+        "question": "在修道院建筑群中怎样辨认主教堂？",
+        "answer": "先找层层向上收束的教堂体量，从大学街一侧观察它与邻近修道院建筑的区别。"
+      },
+      "en": {
+        "question": "How do I pick out the cathedral in the monastery ensemble?",
+        "answer": "Look for the compact rising tiers and compare them with the neighbouring buildings from Universytetska Street."
+      },
+      "uk": {
+        "question": "Як знайти собор серед будівель монастиря?",
+        "answer": "Шукайте компактні яруси, що піднімаються вгору, і порівняйте їх із сусідніми будівлями з Університетської."
+      },
+      "ru": {
+        "question": "Как найти собор среди зданий монастыря?",
+        "answer": "Ищите компактные вертикальные ярусы и сравните их с соседними зданиями с Университетской."
+      }
+    }
+  },
+  "choral-synagogue": {
+    "faq": {
+      "zh": {
+        "question": "从街上最值得看什么？",
+        "answer": "把会堂的大拱门和穹顶放在同一视角。留在人行区，进院或室内拍摄前先按社群指引办理。"
+      },
+      "en": {
+        "question": "What should I look for from the street?",
+        "answer": "Put the central arch and dome in the same view. Stay on the footway and follow congregation guidance for access or indoor photography."
+      },
+      "uk": {
+        "question": "На що дивитися з вулиці?",
+        "answer": "Охопіть центральну арку й купол одним поглядом. Залишайтеся на тротуарі, а щодо входу й зйомки дотримуйтеся правил громади."
+      },
+      "ru": {
+        "question": "На что смотреть с улицы?",
+        "answer": "Охватите центральную арку и купол одним взглядом. Оставайтесь на тротуаре, а для входа и съёмки следуйте правилам общины."
+      }
+    }
+  },
+  "catholic-assumption-cathedral": {
+    "faq": {
+      "zh": {
+        "question": "导航时怎样避免走到同名的东正教堂？",
+        "answer": "输入果戈理街4号和天主教主教座堂，认准红砖尖拱立面。"
+      },
+      "en": {
+        "question": "How do I avoid the similarly named Orthodox cathedral?",
+        "answer": "Use 4 Hohol Street and the Catholic cathedral name. Look for the pointed arches in red brick."
+      },
+      "uk": {
+        "question": "Як не переплутати собор з однойменним православним?",
+        "answer": "Шукайте католицький собор за адресою Гоголя, 4. Орієнтир — стрілчасті арки в червоній цеглі."
+      },
+      "ru": {
+        "question": "Как не перепутать собор с одноимённым православным?",
+        "answer": "Ищите католический собор на Гоголя, 4. Ориентир — стрельчатые арки в красной кирпичной кладке."
+      }
+    }
+  },
+  "sumtsov-historical-museum": {
+    "faq": {
+      "zh": {
+        "question": "博物馆闭馆时，这一站怎么安排？",
+        "answer": "从宪法广场观看建筑外观，再接大学街的代祷主教座堂或安息主教座堂。馆方重新开放后再安排看展。"
+      },
+      "en": {
+        "question": "How do I plan this stop while the museum is closed?",
+        "answer": "View the exterior from Constitution Square and continue to one of the cathedrals on Universytetska Street. Plan the gallery visit after the museum reopens."
+      },
+      "uk": {
+        "question": "Як спланувати зупинку, коли музей зачинений?",
+        "answer": "Огляньте будівлю з майдану Конституції та продовжіть до одного із соборів на Університетській. Виставку заплануйте після відкриття музею."
+      },
+      "ru": {
+        "question": "Как спланировать остановку, пока музей закрыт?",
+        "answer": "Осмотрите здание с площади Конституции и продолжите к одному из соборов на Университетской. Выставку запланируйте после открытия музея."
+      }
+    },
+    "access": {
+      "source": "https://museum.kh.ua/vidvidaty/",
+      "copy": {
+        "zh": {
+          "hours": "馆方公告暂停接待；行程先安排外观。",
+          "tickets": "恢复开放后由博物馆公布票价。"
+        },
+        "en": {
+          "hours": "The museum announces a temporary closure. Plan an exterior stop.",
+          "tickets": "The museum will post prices when it reopens."
+        },
+        "uk": {
+          "hours": "За оголошенням музею, він тимчасово зачинений. Плануйте зовнішній огляд.",
+          "tickets": "Ціни музей оприлюднить після відкриття."
+        },
+        "ru": {
+          "hours": "Музей объявил о временном закрытии. Планируйте внешний осмотр.",
+          "tickets": "Цены музей опубликует после открытия."
+        }
+      }
+    }
+  },
+  "art-museum": {
+    "faq": {
+      "zh": {
+        "question": "展厅里能用闪光灯或三脚架吗？",
+        "answer": "馆方禁止使用闪光灯、三脚架和自拍设备。临展和瓷器展还有各自的拍摄规则，入场先看当场提示。"
+      },
+      "en": {
+        "question": "Can I use flash or a tripod in the galleries?",
+        "answer": "The museum prohibits flash, tripods and selfie equipment. Temporary exhibitions and the porcelain display have their own restrictions."
+      },
+      "uk": {
+        "question": "Чи можна знімати зі спалахом або штативом?",
+        "answer": "Музей забороняє спалах, штативи й пристрої для селфі. Для тимчасових виставок і порцеляни діють окремі правила."
+      },
+      "ru": {
+        "question": "Можно ли снимать со вспышкой или штативом?",
+        "answer": "Музей запрещает вспышку, штативы и устройства для селфи. Для временных выставок и фарфора действуют отдельные правила."
+      }
+    },
+    "access": {
+      "source": "https://artmuseum.kh.ua/kvytky.html",
+      "copy": {
+        "zh": {
+          "hours": "按馆方公告选择当天开放的展厅和临展。",
+          "tickets": "展览、讲解和部分拍摄服务分别计费；查看当期展览及馆方票务说明。"
+        },
+        "en": {
+          "hours": "Use museum notices to choose the galleries and exhibitions open that day.",
+          "tickets": "Exhibitions, tours and some photography services are priced separately. Check the venue’s ticket information."
+        },
+        "uk": {
+          "hours": "Доступні зали й тимчасові виставки обирайте за оголошеннями музею.",
+          "tickets": "Виставки, екскурсії й окремі послуги зйомки оплачують окремо. Звірте квиткові умови музею."
+        },
+        "ru": {
+          "hours": "Доступные залы и временные выставки выбирайте по объявлениям музея.",
+          "tickets": "Выставки, экскурсии и отдельные услуги съёмки оплачиваются отдельно. Смотрите билетные условия музея."
+        }
+      }
+    }
+  },
+  "literary-museum": {
+    "faq": {
+      "zh": {
+        "question": "只有一小时，先看什么？",
+        "answer": "先从当天展览选一位作者或一个文学团体，把手稿、版本和时间线连起来看。"
+      },
+      "en": {
+        "question": "What should I focus on with only an hour?",
+        "answer": "Choose one author or literary group from the day’s exhibitions and pair the manuscripts and editions with their timeline."
+      },
+      "uk": {
+        "question": "На чому зосередитися, якщо є лише година?",
+        "answer": "Оберіть одного автора чи групу з актуальних виставок і зіставте рукописи та видання з хронологією."
+      },
+      "ru": {
+        "question": "На чём сосредоточиться, если есть только час?",
+        "answer": "Выберите одного автора или группу из актуальных выставок и сопоставьте рукописи и издания с хронологией."
+      }
+    },
+    "access": {
+      "source": "https://litme.com.ua/uk/",
+      "copy": {
+        "zh": {
+          "hours": "馆方公布周三至周日 10:00–18:00；主题活动查当天公告。",
+          "tickets": "按展览或活动类型查看馆方报名及购票说明。"
+        },
+        "en": {
+          "hours": "The museum lists Wednesday–Sunday, 10:00–18:00. Check notices for special events.",
+          "tickets": "Use the museum listing for admission or booking for your exhibition or event."
+        },
+        "uk": {
+          "hours": "На сайті музею зазначено середу–неділю, 10:00–18:00. Для подій звірте оголошення.",
+          "tickets": "Умови входу або запису дивіться в оголошенні конкретної виставки чи події."
+        },
+        "ru": {
+          "hours": "На сайте музея указаны среда–воскресенье, 10:00–18:00. Для событий сверяйтесь с объявлениями.",
+          "tickets": "Условия входа или записи смотрите в объявлении конкретной выставки или события."
+        }
+      }
+    }
+  },
+  "kharkiv-zoo": {
+    "faq": {
+      "zh": {
+        "question": "怎样把动物园和舍甫琴科花园排在一起？",
+        "answer": "把动物园放在有足够时间的一段。先核对当天入口，再把花园安排为前后衔接的短散步。"
+      },
+      "en": {
+        "question": "How should I combine the zoo and Shevchenko Garden?",
+        "answer": "Give the zoo the longer slot, confirm its current entrance and use the garden for a short walk before or afterwards."
+      },
+      "uk": {
+        "question": "Як поєднати зоопарк і сад Шевченка?",
+        "answer": "Виділіть більше часу на зоопарк, звірте доступний вхід і заплануйте коротку прогулянку садом до або після нього."
+      },
+      "ru": {
+        "question": "Как совместить зоопарк и сад Шевченко?",
+        "answer": "Отведите больше времени зоопарку, сверьте доступный вход и запланируйте короткую прогулку по саду до или после."
+      }
+    }
+  },
+  "opera-house": {
+    "faq": {
+      "zh": {
+        "question": "门票上写 Loft Stage，该怎么找入口？",
+        "answer": "先核对节目单和票面的场地及入口提示。苏姆斯卡街25号有不同演出空间，到楼前再按该场指示走。"
+      },
+      "en": {
+        "question": "How do I find the entrance for Loft Stage?",
+        "answer": "Check the venue and entrance on the ticket and programme. The complex at 25 Sumska has multiple performance spaces."
+      },
+      "uk": {
+        "question": "Як знайти вхід до Loft Stage?",
+        "answer": "Звірте зал і вхід у квитку та афіші. На Сумській, 25 є різні сценічні майданчики."
+      },
+      "ru": {
+        "question": "Как найти вход на Loft Stage?",
+        "answer": "Сверьте зал и вход в билете и афише. На Сумской, 25 есть разные сценические площадки."
+      }
+    }
+  },
+  "philharmonic": {
+    "faq": {
+      "zh": {
+        "question": "历史音乐厅和管风琴厅怎样区分？",
+        "answer": "以演出公告和票面上的厅名为准。到了雷马尔斯卡街，再按所列厅名找入口。"
+      },
+      "en": {
+        "question": "How do I distinguish the historic hall from the organ hall?",
+        "answer": "Use the hall name on the event listing and ticket, then follow signage for that hall from Rymarska Street."
+      },
+      "uk": {
+        "question": "Як відрізнити історичну залу від органної?",
+        "answer": "Звірте назву зали в афіші й квитку, а на Римарській ідіть за вказівниками саме до неї."
+      },
+      "ru": {
+        "question": "Как отличить исторический зал от органного?",
+        "answer": "Сверьте название зала в афише и билете, а на Рымарской следуйте указателям именно к нему."
+      }
+    }
+  },
+  "shevchenko-drama-theatre": {
+    "faq": {
+      "zh": {
+        "question": "爱看建筑，没订演出票也值得走到这里吗？",
+        "answer": "可以按外观停留规划。从苏姆斯卡街人行道看中央入口和上层装饰窗，之后步行串联市中心其他地标。"
+      },
+      "en": {
+        "question": "Is the building worth a stop without a performance ticket?",
+        "answer": "Plan an exterior stop. From the Sumska footway, look at the entrance and ornamented upper windows before continuing through the centre."
+      },
+      "uk": {
+        "question": "Чи варто оглянути будівлю без квитка?",
+        "answer": "Так, для зовнішнього огляду. З тротуару Сумської роздивіться вхід і оздоблені верхні вікна, далі продовжіть прогулянку центром."
+      },
+      "ru": {
+        "question": "Стоит ли смотреть здание без билета?",
+        "answer": "Да, для внешнего осмотра. С тротуара Сумской рассмотрите вход и украшенные верхние окна, затем продолжите прогулку по центру."
+      }
+    }
+  },
+  "railway-station": {
+    "faq": {
+      "zh": {
+        "question": "拍站房和赶火车，分别从哪边走？",
+        "answer": "拍外观从站前广场取景；乘车进站后按电子屏核对列车和站台，给安检和步行留时间。"
+      },
+      "en": {
+        "question": "Where should I go for a photo versus a train?",
+        "answer": "Frame the exterior from Station Square. For a train, use the departure board to confirm its platform and allow time to reach it."
+      },
+      "uk": {
+        "question": "Куди йти для фото, а куди — на поїзд?",
+        "answer": "Фасад знімайте з Привокзального майдану. Для посадки звірте поїзд і платформу на табло та залиште час на перехід."
+      },
+      "ru": {
+        "question": "Куда идти для фотографии, а куда — на поезд?",
+        "answer": "Снимайте фасад с Привокзальной площади. Для посадки сверьте поезд и платформу на табло и оставьте время на переход."
+      }
+    }
+  },
+  "slovo-building": {
+    "faq": {
+      "zh": {
+        "question": "可以进入作家公寓楼的楼梯间吗？",
+        "answer": "这里是住宅，按街道外观游览安排。在文化街人行道看纪念牌和立面，避开住户出入口。"
+      },
+      "en": {
+        "question": "Can I visit the stairwell?",
+        "answer": "Treat this as an exterior stop at a residential building. Read the plaque from Kultury Street and leave entrances clear."
+      },
+      "uk": {
+        "question": "Чи можна заходити до під’їзду?",
+        "answer": "Це житловий будинок, тож оглядайте його з вулиці. Роздивіться дошку з тротуару на Культури й не перекривайте входи."
+      },
+      "ru": {
+        "question": "Можно ли заходить в подъезд?",
+        "answer": "Это жилой дом, поэтому осматривайте его с улицы. Посмотрите на доску с тротуара на Культуры и не перекрывайте входы."
+      }
+    }
+  },
+  "house-of-projects": {
+    "faq": {
+      "zh": {
+        "question": "怎样找到正确的大学主楼？",
+        "answer": "导航输入自由广场4号。国家工业大楼是相邻的另一处地标，留意大学主楼连贯的长立面。"
+      },
+      "en": {
+        "question": "How do I find the correct university building?",
+        "answer": "Use 4 Freedom Square. Derzhprom is a separate neighbour. Look for the university building’s long continuous frontage."
+      },
+      "uk": {
+        "question": "Як знайти потрібний корпус університету?",
+        "answer": "Введіть майдан Свободи, 4. Держпром — сусідня споруда. Шукайте довгий суцільний фасад головного корпусу."
+      },
+      "ru": {
+        "question": "Как найти нужный корпус университета?",
+        "answer": "Введите площадь Свободы, 4. Госпром — соседнее здание. Ищите длинный непрерывный фасад главного корпуса."
+      }
+    }
+  },
+  "drobytsky-yar": {
+    "faq": {
+      "zh": {
+        "question": "地图上应选峡谷还是纪念地入口？",
+        "answer": "选大屠杀纪念地的访客入口标记，按现场开放范围参观，不从谷地的小路抄近。"
+      },
+      "en": {
+        "question": "Should I navigate to the ravine or the memorial entrance?",
+        "answer": "Choose the Holocaust memorial visitor entrance, follow signed access and avoid shortcuts through the ravine."
+      },
+      "uk": {
+        "question": "Прокладати маршрут до балки чи до входу меморіалу?",
+        "answer": "Оберіть вхід для відвідувачів меморіалу Голокосту, дотримуйтеся вказівників і не скорочуйте шлях балкою."
+      },
+      "ru": {
+        "question": "Куда прокладывать маршрут — к балке или ко входу мемориала?",
+        "answer": "Выберите вход для посетителей мемориала Холокоста, следуйте указателям и не срезайте путь через балку."
+      }
+    }
+  },
+  "central-park": {
+    "faq": {
+      "zh": {
+        "question": "只想散步，和乘游乐设施要怎样分别安排？",
+        "answer": "散步可从苏姆斯卡街一侧走主林荫道。若打算乘设施，另外查当天运行情况和单项票价。"
+      },
+      "en": {
+        "question": "How do I plan a walk separately from the rides?",
+        "answer": "Start the walk on the main avenue from Sumska Street. Check ride operations and prices separately if you plan to ride."
+      },
+      "uk": {
+        "question": "Як розділити прогулянку й атракціони?",
+        "answer": "Почніть прогулянку головною алеєю від Сумської. Роботу атракціонів та їхні ціни перевірте окремо."
+      },
+      "ru": {
+        "question": "Как разделить прогулку и аттракционы?",
+        "answer": "Начните прогулку по главной аллее от Сумской. Работу аттракционов и цены проверяйте отдельно."
+      }
+    },
+    "access": {
+      "source": "https://centralpark.kh.ua/ua/bilety/",
+      "copy": {
+        "zh": {
+          "hours": "散步与乘坐游乐设施分开安排；设施按各自时段运行。",
+          "tickets": "游乐设施单独购票，按园方价目表在园内售票处购买。"
+        },
+        "en": {
+          "hours": "Plan the walk separately from the rides, which operate on their own schedules.",
+          "tickets": "Ride tickets are sold separately at park ticket offices at the posted prices."
+        },
+        "uk": {
+          "hours": "Прогулянку плануйте окремо від атракціонів, які працюють за власним графіком.",
+          "tickets": "Квитки на атракціони купують окремо в касах парку за прейскурантом."
+        },
+        "ru": {
+          "hours": "Прогулку планируйте отдельно от аттракционов, у которых свой график.",
+          "tickets": "Билеты на аттракционы покупают отдельно в кассах парка по прейскуранту."
+        }
+      }
+    }
+  },
+  "shevchenko-garden": {
+    "faq": {
+      "zh": {
+        "question": "短时间散步，适合从哪儿开始？",
+        "answer": "从苏姆斯卡街舍甫琴科纪念碑出发。时间短就沿主道往返，时间宽松再往阶梯水景一侧走。"
+      },
+      "en": {
+        "question": "Where should I start a short walk?",
+        "answer": "Start at the Shevchenko monument on Sumska. Retrace the main path for a short loop, or continue towards the cascades if you have more time."
+      },
+      "uk": {
+        "question": "Звідки почати коротку прогулянку?",
+        "answer": "Від пам’ятника Шевченку на Сумській. За браку часу поверніться головною алеєю, за можливості продовжіть до каскадів."
+      },
+      "ru": {
+        "question": "Откуда начать короткую прогулку?",
+        "answer": "От памятника Шевченко на Сумской. Если времени мало, вернитесь главной аллеей, а если есть запас — продолжите к каскадам."
+      }
+    }
+  },
+  "karazin-botanical-garden": {
+    "faq": {
+      "zh": {
+        "question": "大学植物园有多个地址，该从哪个园区过去？",
+        "answer": "这一页介绍帕夫洛韦波莱园区，使用奥塔卡拉·亚罗沙街24号，不要选靠近市中心的克洛奇基夫斯卡街园区。"
+      },
+      "en": {
+        "question": "Which botanical garden address should I use?",
+        "answer": "This page covers the Pavlove Pole site at 24 Otakara Yarosha Street. Select that site rather than the one on Klochkivska Street."
+      },
+      "uk": {
+        "question": "Яку адресу ботсаду обрати?",
+        "answer": "Тут описано ділянку на Павловому Полі за адресою Отакара Яроша, 24. Обирайте саме її, а не ділянку на Клочківській."
+      },
+      "ru": {
+        "question": "Какой адрес ботанического сада выбрать?",
+        "answer": "Здесь описан участок на Павловом Поле по адресу Отакара Яроша, 24. Выберите его, а не участок на Клочковской."
+      }
+    }
+  },
+  "lisopark": {
+    "faq": {
+      "zh": {
+        "question": "第一次去，怎样避免走到另一个出口？",
+        "answer": "在地图上保存进入点，选有标识的开放步道往返，不把穿越整片林区作为第一次的路线。"
+      },
+      "en": {
+        "question": "How do I avoid ending up at a different exit?",
+        "answer": "Save your entry point and retrace an open marked path. Keep a first visit to one part of the forest."
+      },
+      "uk": {
+        "question": "Як повернутися до потрібного виходу?",
+        "answer": "Збережіть точку входу й поверніться тією самою відкритою позначеною доріжкою. Для першої прогулянки оберіть одну частину лісу."
+      },
+      "ru": {
+        "question": "Как вернуться к нужному выходу?",
+        "answer": "Сохраните точку входа и вернитесь по той же открытой обозначенной дорожке. Для первой прогулки выберите одну часть леса."
+      }
+    }
+  },
+  "feldman-ecopark": {
+    "faq": {
+      "zh": {
+        "question": "去利斯内村要怎样安排返程？",
+        "answer": "出发前在地图确认利斯内村园区入口，同时核对回程交通和实际上车点。"
+      },
+      "en": {
+        "question": "How should I plan the return from Lisne?",
+        "answer": "Before setting out, match the Lisne entrance to your map and check the return transport and actual pickup stop."
+      },
+      "uk": {
+        "question": "Як спланувати повернення з Лісного?",
+        "answer": "Перед виїздом звірте вхід у Лісному та перевірте зворотний транспорт і фактичну зупинку посадки."
+      },
+      "ru": {
+        "question": "Как спланировать возвращение из Лесного?",
+        "answer": "До выезда сверьте вход в Лесном, обратный транспорт и фактическую остановку посадки."
+      }
+    }
+  },
+  "metalist-stadium": {
+    "faq": {
+      "zh": {
+        "question": "有比赛时应该用哪个入口？",
+        "answer": "用地址找体育场，再按票面扇区和入场门走。拍外观时可在人行区观察外露钢支架。"
+      },
+      "en": {
+        "question": "Which entrance should I use for a match?",
+        "answer": "Navigate to the stadium, then use the sector and gate on your ticket. For an exterior view, look at the exposed supports from the footway."
+      },
+      "uk": {
+        "question": "Яким входом користуватися під час матчу?",
+        "answer": "Прокладіть маршрут до стадіону, далі йдіть за сектором і воротами в квитку. Металеві опори оглядайте з тротуару."
+      },
+      "ru": {
+        "question": "Каким входом пользоваться во время матча?",
+        "answer": "Найдите стадион, затем идите к сектору и воротам из билета. Металлические опоры осматривайте с тротуара."
+      }
+    }
+  },
+  "cathedral-mosque": {
+    "faq": {
+      "zh": {
+        "question": "礼拜期间怎么安排行程？",
+        "answer": "在雅罗斯拉夫斯卡街观察宣礼塔。是否进院及能否拍摄按会众接待安排，给礼拜者留出入口。"
+      },
+      "en": {
+        "question": "How should I plan a stop around prayers?",
+        "answer": "View the minaret from Yaroslavska Street. Follow congregation guidance for access and photography and keep the entrance clear."
+      },
+      "uk": {
+        "question": "Як спланувати зупинку під час молитви?",
+        "answer": "Огляньте мінарет з Ярославської. Щодо входу й фото дотримуйтеся вказівок громади та не перекривайте прохід."
+      },
+      "ru": {
+        "question": "Как спланировать остановку во время молитвы?",
+        "answer": "Осмотрите минарет с Ярославской. Для входа и фото следуйте указаниям общины и не занимайте проход."
+      }
+    }
+  },
+  "city-hall": {
+    "faq": {
+      "zh": {
+        "question": "市政厅适合怎么和广场串起来？",
+        "answer": "先在宪法广场看市政厅外观，再沿开放人行区走向历史博物馆一侧，比较两栋建筑的立面。"
+      },
+      "en": {
+        "question": "How do I combine City Hall with Constitution Square?",
+        "answer": "View City Hall from the square, then follow the open footway towards the Historical Museum and compare the façades."
+      },
+      "uk": {
+        "question": "Як поєднати міськраду з майданом Конституції?",
+        "answer": "Огляньте будинок із площі й відкритим тротуаром пройдіть до історичного музею, порівнюючи фасади."
+      },
+      "ru": {
+        "question": "Как совместить горсовет с площадью Конституции?",
+        "answer": "Осмотрите здание с площади и по открытому тротуару пройдите к историческому музею, сравнивая фасады."
+      }
+    }
+  },
+  "strilka-square": {
+    "faq": {
+      "zh": {
+        "question": "在哪里能看到两条河汇合？",
+        "answer": "从可通行的河滨步道看向步行桥，把两条河道和桥一起纳入视野。"
+      },
+      "en": {
+        "question": "Where can I see the rivers meet?",
+        "answer": "Look towards the footbridge from an open part of the embankment, with both river channels visible across the view."
+      },
+      "uk": {
+        "question": "Звідки видно злиття річок?",
+        "answer": "З відкритої ділянки набережної подивіться в бік пішохідного мосту, щоб охопити обидва русла."
+      },
+      "ru": {
+        "question": "Откуда видно слияние рек?",
+        "answer": "С открытого участка набережной посмотрите в сторону пешеходного моста, чтобы охватить оба русла."
+      }
+    }
+  },
+  "pavlivska-square": {
+    "faq": {
+      "zh": {
+        "question": "广场最适合从哪里看向河边？",
+        "answer": "先在公共人行区找到劳动宫一侧，再顺着通向洛潘河的街道轴线观察，过街使用标线人行道。"
+      },
+      "en": {
+        "question": "Where should I look for the view towards the river?",
+        "answer": "Find the Palace of Labour side of the square, then follow the street axis towards the Lopan from the footway."
+      },
+      "uk": {
+        "question": "Звідки краще видно напрямок до річки?",
+        "answer": "Знайдіть бік Палацу праці і з тротуару простежте вісь вулиці до Лопані."
+      },
+      "ru": {
+        "question": "Откуда лучше виден путь к реке?",
+        "answer": "Найдите сторону Дворца труда и с тротуара проследите ось улицы к Лопани."
+      }
+    }
+  },
+  "molodizhnyi-park": {
+    "faq": {
+      "zh": {
+        "question": "带孩子经过纪念区时怎样安排？",
+        "answer": "从斯科沃罗达街一侧进入，走开放主步道，把休息和活动安排在一般游憩区。"
+      },
+      "en": {
+        "question": "How should I plan a family walk past the memorial areas?",
+        "answer": "Enter from the Skovorody Street side, follow an open main path and pause in the recreation areas."
+      },
+      "uk": {
+        "question": "Як пройти з дітьми повз меморіальні місця?",
+        "answer": "Зайдіть зі Сковороди, ідіть відкритою алеєю й зупиняйтеся на відпочинок у рекреаційних зонах."
+      },
+      "ru": {
+        "question": "Как пройти с детьми мимо мемориальных мест?",
+        "answer": "Зайдите со стороны Сковороды, идите по открытой аллее и останавливайтесь в зонах отдыха."
+      }
+    }
+  },
+  "kvitka-park": {
+    "faq": {
+      "zh": {
+        "question": "用什么关键词能找到奥斯诺瓦的公园？",
+        "answer": "用当地园名加奥斯诺瓦街区搜索，选公园结果。以出入口为往返基点，再沿开放步道看老树。"
+      },
+      "en": {
+        "question": "What should I enter to find the park in Osnova?",
+        "answer": "Search the local park name together with Osnova and select the park. Use your entrance as the return point for a walk among the mature trees."
+      },
+      "uk": {
+        "question": "Що ввести для пошуку парку на Основі?",
+        "answer": "Поєднайте місцеву назву парку зі словом «Основа». Від входу пройдіть відкритою доріжкою до старих дерев і поверніться назад."
+      },
+      "ru": {
+        "question": "Что ввести для поиска парка в Основе?",
+        "answer": "Соедините местное название парка со словом «Основа». От входа пройдите по открытой дорожке к старым деревьям и вернитесь назад."
+      }
+    }
+  },
+  "zelenyi-hai-park": {
+    "faq": {
+      "zh": {
+        "question": "怎样确认导航指向拖拉机厂街区的绿林公园？",
+        "answer": "搜索乌克兰语园名并带上 ХТЗ，核对结果在哈尔科夫东部，再确定返回的出口。"
+      },
+      "en": {
+        "question": "How do I confirm I have the KhTZ park?",
+        "answer": "Search the Ukrainian name with KhTZ, confirm the result is in eastern Kharkiv and choose the exit you will return to."
+      },
+      "uk": {
+        "question": "Як переконатися, що це парк у районі ХТЗ?",
+        "answer": "Додайте «ХТЗ» до української назви, звірте східну частину Харкова й виберіть вихід для повернення."
+      },
+      "ru": {
+        "question": "Как убедиться, что это парк в районе ХТЗ?",
+        "answer": "Добавьте «ХТЗ» к украинскому названию, сверьте восточную часть Харькова и выберите выход для возвращения."
+      }
+    }
+  },
+  "kharkiv-planetarium": {
+    "faq": {
+      "zh": {
+        "question": "现在可以直接到现场看穹顶电影吗？",
+        "answer": "天文馆网站公告显示暂停接待现场观众。出发前查看恢复公告；目前可按外观短停安排。"
+      },
+      "en": {
+        "question": "Can I turn up for a dome show?",
+        "answer": "The planetarium’s notice says it is not receiving audiences in its halls. Check for a reopening announcement; plan this as an exterior stop in the meantime."
+      },
+      "uk": {
+        "question": "Чи можна прийти на купольний сеанс без запланованого візиту?",
+        "answer": "За повідомленням планетарію, глядачів у залах зараз не приймають. Стежте за оголошенням про відновлення, а поки плануйте зовнішній огляд."
+      },
+      "ru": {
+        "question": "Можно ли прийти прямо на купольный сеанс?",
+        "answer": "По сообщению планетария, зрителей в залах пока не принимают. Следите за объявлением об открытии и пока планируйте внешний осмотр."
+      }
+    },
+    "access": {
+      "source": "https://planetarium-kharkov.org/?q=planetariy-u-kharkovi-zaprohuje",
+      "copy": {
+        "zh": {
+          "hours": "馆方公告暂停接待现场观众。",
+          "tickets": "现场场次恢复后，按节目和座位查询票价。"
+        },
+        "en": {
+          "hours": "The planetarium has suspended in-person shows, according to its notice.",
+          "tickets": "Check the programme and seat prices when in-person shows resume."
+        },
+        "uk": {
+          "hours": "За оголошенням планетарію, прийом глядачів у залах призупинено.",
+          "tickets": "Після поновлення сеансів звірте програму й ціну місця."
+        },
+        "ru": {
+          "hours": "По сообщению планетария, приём зрителей в залах приостановлен.",
+          "tickets": "После возобновления сеансов сверьте программу и стоимость места."
+        }
+      }
+    }
+  },
+  "puppet-theatre": {
+    "faq": {
+      "zh": {
+        "question": "看戏要去宪法广场24号吗？",
+        "answer": "24号是历史剧场建筑。看戏必须按具体场次的地址导航，官方节目单列有多个演出地点。"
+      },
+      "en": {
+        "question": "Should I go to 24 Constitution Square for a show?",
+        "answer": "That is the historic theatre building. Use the address of your specific performance, since the official programme lists multiple venues."
+      },
+      "uk": {
+        "question": "Чи йти на виставу на майдан Конституції, 24?",
+        "answer": "Це історична будівля. Для вистави користуйтеся адресою конкретного показу, бо в афіші зазначено кілька майданчиків."
+      },
+      "ru": {
+        "question": "Нужно ли идти на спектакль на площадь Конституции, 24?",
+        "answer": "Это историческое здание. Для спектакля используйте адрес конкретного показа, поскольку в афише указано несколько площадок."
+      }
+    },
+    "access": {
+      "source": "https://puppet.kharkov.ua/afisha.html",
+      "copy": {
+        "zh": {
+          "hours": "按具体场次的日期、开演时间和地址到场。",
+          "tickets": "官方节目单列儿童剧每位 250 格里夫纳，成人剧每位 350 格里夫纳起；购票时核对具体场次。"
+        },
+        "en": {
+          "hours": "Use the date, starting time and address of your chosen performance.",
+          "tickets": "The official programme lists children’s shows at UAH 250 per person and adult shows from UAH 350. Check the chosen performance when booking."
+        },
+        "uk": {
+          "hours": "Звірте дату, час початку й адресу конкретної вистави.",
+          "tickets": "В афіші дитячі вистави коштують 250 грн за глядача, дорослі — від 350 грн. Звірте обраний показ під час купівлі."
+        },
+        "ru": {
+          "hours": "Сверьте дату, время начала и адрес конкретного спектакля.",
+          "tickets": "В афише детские спектакли стоят 250 грн за зрителя, взрослые — от 350 грн. Проверьте выбранный показ при покупке."
+        }
+      }
+    }
+  },
+  "kharkiv-circus": {
+    "faq": {
+      "zh": {
+        "question": "怎么确认看到的是马戏团现有圆形建筑？",
+        "answer": "导航选布赫里莫娃广场1号。站在广场公共人行区，可把弧形外墙和屋盖拍在一起。"
+      },
+      "en": {
+        "question": "How do I find the present circular circus building?",
+        "answer": "Use 1 Iryna Buhrymova Square. The public footway gives a view of both the curved wall and roof."
+      },
+      "uk": {
+        "question": "Як знайти нинішню круглу будівлю цирку?",
+        "answer": "Введіть майдан Ірини Бугримової, 1. З пішохідної частини видно круглу стіну й дах."
+      },
+      "ru": {
+        "question": "Как найти нынешнее круглое здание цирка?",
+        "answer": "Введите площадь Ирины Бугримовой, 1. С пешеходной части видны круглая стена и крыша."
+      }
+    }
+  }
+}
