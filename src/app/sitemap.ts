@@ -1,4 +1,6 @@
 import { MetadataRoute } from 'next';
+import { routing } from '@/i18n/routing';
+import { attractionLanguages, attractionUrl, nearbyAttractions } from '@/lib/nearby';
 
 export const dynamic = 'force-static';
 
@@ -30,6 +32,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
           languages,
         },
       });
+    }
+  }
+
+  for (const place of nearbyAttractions) {
+    const languages = attractionLanguages(place.slug);
+    for (const locale of routing.locales) {
+      sitemap.push({ url: attractionUrl(locale, place.slug), alternates: { languages } });
     }
   }
 

@@ -3,7 +3,7 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import type { Metadata } from 'next';
-import { SITE, buildAttractionJsonLd } from '@/lib/site';
+import { SITE } from '@/lib/site';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -100,9 +100,6 @@ export default async function LocaleLayout({
     'uk': 'uk',
   };
 
-  // TouristAttraction 结构化数据（JSON-LD，置于 <head>）
-  const attractionJsonLd = buildAttractionJsonLd(messages.meta.description);
-
   return (
     <html lang={langMap[locale] || 'uk'} suppressHydrationWarning>
       <head>
@@ -147,13 +144,6 @@ export default async function LocaleLayout({
         <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
         <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
         <link rel="icon" type="image/png" sizes="512x512" href="/icons/icon-512.png" />
-        {/* 单景点 SEO：TouristAttraction JSON-LD */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(attractionJsonLd).replace(/</g, '\\u003c'),
-          }}
-        />
         <script
           dangerouslySetInnerHTML={{
             __html: `

@@ -1,4 +1,5 @@
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { buildAttractionJsonLd } from '@/lib/site';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import BreadcrumbBar from '@/components/BreadcrumbBar';
@@ -30,9 +31,12 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: 'meta' });
+  const structured = buildAttractionJsonLd(t('description'));
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structured).replace(/</g, '\\u003c') }} />
       <Header />
       <main>
         <Hero />

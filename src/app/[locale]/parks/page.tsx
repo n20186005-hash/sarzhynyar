@@ -2,7 +2,9 @@ import { setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { routing } from '@/i18n/routing';
+import { routing, type Locale } from '@/i18n/routing';
+import { nearbyUi, categoryText } from '@/data/nearby-ui';
+import { attractionPath, nearbyAttractions } from '@/lib/nearby';
 import { SITE } from '@/lib/site';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -60,7 +62,8 @@ export async function generateMetadata({
 function ParksContent() {
   const t = useTranslations('kharkivParks');
   const ht = useTranslations('header');
-  const locale = useLocale();
+  const locale = useLocale() as Locale;
+  const ui = nearbyUi[locale];
   const messages = useMessages() as any;
   const items = (messages?.kharkivParks?.items || []) as Array<{
     name: string;
@@ -68,11 +71,12 @@ function ParksContent() {
     text: string;
   }>;
   const homeHref = `/${locale}/`;
+  const originalGuideSlugs = [null, 'karazin-botanical-garden', 'lisopark', 'central-park', 'shevchenko-garden'];
 
   return (
     <div className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
       <Header />
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-32 pb-20">
+      <main className="max-w-4xl mx-auto px-4 sm:px-6 pt-32 pb-20">
         <a
           href={homeHref}
           className="inline-flex items-center gap-2 text-sm font-medium mb-10 transition-colors"
@@ -97,7 +101,10 @@ function ParksContent() {
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          {items.map((item, i) => (
+          {items.map((item, i) => {
+            const slug = originalGuideSlugs[i];
+            const href = slug ? attractionPath(locale, slug) : homeHref;
+            return (
             <article
               key={i}
               className="rounded-xl border p-6"
@@ -107,14 +114,28 @@ function ParksContent() {
                 {item.tag}
               </p>
               <h2 className="font-display text-xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>
-                {item.name}
+                <a className="underline" href={href}>{item.name}</a>
               </h2>
               <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
                 {item.text}
               </p>
             </article>
-          ))}
+            );
+          })}
         </div>
+
+        <section className="mt-10">
+          <h2 className="font-display text-2xl font-semibold mb-3">{ui.directory}</h2>
+          <p className="mb-5">{ui.intro}</p>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {nearbyAttractions.map(place => (
+              <li key={place.slug} className="rounded-xl border p-4" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
+                <a className="font-semibold underline" href={attractionPath(locale, place.slug)}>{place.copy[locale].name}</a>
+                <p className="mt-1 text-sm">{categoryText(place.kind, locale).name}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
 
         <div
           className="rounded-xl mt-10 p-8 sm:p-10"
@@ -138,7 +159,7 @@ function ParksContent() {
         <p className="mt-8 text-sm leading-relaxed" style={{ color: 'var(--text-muted)' }}>
           {t('note')}
         </p>
-      </div>
+      </main>
       <Footer />
     </div>
   );
